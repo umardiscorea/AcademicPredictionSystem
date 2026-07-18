@@ -1,0 +1,1001 @@
+Matric_No,Department,Attendance,Assignment,Test,Exam,Study_Hours,Risk_Level
+COMP/24/0001,Information Technology,98,81,72,47,7,Moderate Risk
+COMP/24/0002,Statistics,66,39,35,99,18,Low Risk
+COMP/24/0003,Biology,97,94,59,52,10,Moderate Risk
+COMP/24/0004,Biology,90,50,68,86,17,Low Risk
+COMP/24/0005,Physics,96,78,100,65,20,Low Risk
+COMP/24/0006,Biology,64,44,57,50,15,Low Risk
+COMP/24/0007,Statistics,64,41,70,50,1,Moderate Risk
+COMP/24/0008,Information Technology,92,55,48,59,20,Moderate Risk
+COMP/24/0009,Mathematics,44,37,53,42,14,High Risk
+COMP/24/0010,Computer Science,64,77,65,43,15,Low Risk
+COMP/24/0011,Mathematics,50,64,34,54,15,Moderate Risk
+COMP/24/0012,Chemistry,63,96,83,46,14,Low Risk
+COMP/24/0013,Information Technology,54,89,59,79,8,Low Risk
+COMP/24/0014,Information Technology,45,92,45,42,16,Moderate Risk
+COMP/24/0015,Mathematics,82,44,74,39,13,High Risk
+COMP/24/0016,Computer Science,76,88,37,99,17,Low Risk
+COMP/24/0017,Statistics,53,70,92,55,17,Moderate Risk
+COMP/24/0018,Information Technology,77,60,86,90,12,Low Risk
+COMP/24/0019,Statistics,72,58,84,76,8,Moderate Risk
+COMP/24/0020,Mathematics,58,39,34,46,14,Moderate Risk
+COMP/24/0021,Statistics,51,56,96,84,16,Moderate Risk
+COMP/24/0022,Physics,49,81,39,77,17,Low Risk
+COMP/24/0023,Physics,61,59,57,44,8,Moderate Risk
+COMP/24/0024,Chemistry,81,65,80,80,9,Low Risk
+COMP/24/0025,Mathematics,81,75,79,41,5,Moderate Risk
+COMP/24/0026,Mathematics,62,36,78,86,1,High Risk
+COMP/24/0027,Computer Science,100,39,91,90,9,Moderate Risk
+COMP/24/0028,Computer Science,43,51,95,45,7,Moderate Risk
+COMP/24/0029,Mathematics,40,98,97,71,13,Low Risk
+COMP/24/0030,Chemistry,63,61,76,53,5,High Risk
+COMP/24/0031,Statistics,90,61,87,55,5,Moderate Risk
+COMP/24/0032,Mathematics,95,94,66,73,4,Low Risk
+COMP/24/0033,Biology,74,35,62,80,20,Moderate Risk
+COMP/24/0034,Information Technology,59,50,82,91,5,Moderate Risk
+COMP/24/0035,Computer Science,54,88,76,87,20,Low Risk
+COMP/24/0036,Information Technology,46,71,83,68,13,Moderate Risk
+COMP/24/0037,Information Technology,83,38,35,97,7,Moderate Risk
+COMP/24/0038,Computer Science,89,58,88,36,17,Low Risk
+COMP/24/0039,Mathematics,49,52,72,44,2,High Risk
+COMP/24/0040,Statistics,64,57,34,34,11,High Risk
+COMP/24/0041,Information Technology,68,81,35,66,7,Moderate Risk
+COMP/24/0042,Chemistry,48,78,32,45,10,Moderate Risk
+COMP/24/0043,Biology,57,44,31,70,8,Moderate Risk
+COMP/24/0044,Computer Science,42,94,34,96,17,Low Risk
+COMP/24/0045,Mathematics,80,39,55,90,19,Moderate Risk
+COMP/24/0046,Biology,98,73,80,42,10,Low Risk
+COMP/24/0047,Statistics,87,63,90,86,3,Moderate Risk
+COMP/24/0048,Mathematics,83,54,53,76,2,Moderate Risk
+COMP/24/0049,Computer Science,56,92,51,100,11,Low Risk
+COMP/24/0050,Information Technology,73,96,56,100,13,Low Risk
+COMP/24/0051,Statistics,43,99,54,42,6,High Risk
+COMP/24/0052,Physics,64,69,83,67,17,Low Risk
+COMP/24/0053,Physics,66,78,100,81,20,Low Risk
+COMP/24/0054,Information Technology,88,77,85,61,10,Moderate Risk
+COMP/24/0055,Statistics,83,37,42,91,17,Low Risk
+COMP/24/0056,Chemistry,83,79,94,70,14,Low Risk
+COMP/24/0057,Mathematics,86,41,31,76,5,Moderate Risk
+COMP/24/0058,Physics,57,74,90,37,18,Moderate Risk
+COMP/24/0059,Statistics,62,94,97,96,16,Low Risk
+COMP/24/0060,Computer Science,90,87,83,50,8,Low Risk
+COMP/24/0061,Computer Science,46,97,36,96,17,Low Risk
+COMP/24/0062,Mathematics,57,88,72,52,11,Low Risk
+COMP/24/0063,Biology,83,53,46,45,16,Moderate Risk
+COMP/24/0064,Computer Science,94,77,58,37,3,High Risk
+COMP/24/0065,Computer Science,93,35,85,42,5,Moderate Risk
+COMP/24/0066,Chemistry,43,67,57,50,8,High Risk
+COMP/24/0067,Statistics,79,98,31,44,17,Moderate Risk
+COMP/24/0068,Statistics,43,43,39,85,14,Moderate Risk
+COMP/24/0069,Mathematics,52,96,78,77,10,Moderate Risk
+COMP/24/0070,Information Technology,65,93,37,44,16,Low Risk
+COMP/24/0071,Statistics,42,35,72,38,1,High Risk
+COMP/24/0072,Computer Science,94,95,88,89,11,Low Risk
+COMP/24/0073,Chemistry,86,59,76,37,19,Moderate Risk
+COMP/24/0074,Statistics,96,64,57,60,13,Low Risk
+COMP/24/0075,Physics,41,73,30,64,10,Moderate Risk
+COMP/24/0076,Statistics,47,95,69,38,5,Moderate Risk
+COMP/24/0077,Mathematics,79,35,42,100,8,Low Risk
+COMP/24/0078,Chemistry,73,98,80,81,2,Low Risk
+COMP/24/0079,Information Technology,51,75,76,91,17,Low Risk
+COMP/24/0080,Physics,96,43,83,74,12,Moderate Risk
+COMP/24/0081,Physics,72,84,68,34,1,Moderate Risk
+COMP/24/0082,Biology,45,67,60,73,17,Low Risk
+COMP/24/0083,Physics,74,73,48,96,18,Low Risk
+COMP/24/0084,Biology,96,60,53,99,14,Low Risk
+COMP/24/0085,Physics,50,91,50,36,14,Moderate Risk
+COMP/24/0086,Physics,94,44,55,55,11,Moderate Risk
+COMP/24/0087,Biology,68,62,36,99,18,Low Risk
+COMP/24/0088,Computer Science,97,90,95,79,5,Low Risk
+COMP/24/0089,Physics,73,79,95,75,5,Moderate Risk
+COMP/24/0090,Information Technology,52,94,65,83,19,Low Risk
+COMP/24/0091,Computer Science,59,52,46,49,1,High Risk
+COMP/24/0092,Mathematics,58,38,33,47,16,High Risk
+COMP/24/0093,Physics,70,99,32,85,6,Moderate Risk
+COMP/24/0094,Mathematics,85,53,39,83,11,Moderate Risk
+COMP/24/0095,Information Technology,68,51,82,45,18,Moderate Risk
+COMP/24/0096,Mathematics,68,53,69,90,15,Low Risk
+COMP/24/0097,Biology,62,99,31,64,14,Moderate Risk
+COMP/24/0098,Statistics,52,74,99,32,18,Moderate Risk
+COMP/24/0099,Physics,85,53,59,52,1,Moderate Risk
+COMP/24/0100,Computer Science,53,94,32,50,2,High Risk
+COMP/24/0101,Chemistry,88,69,81,77,13,Low Risk
+COMP/24/0102,Physics,54,52,87,59,14,Moderate Risk
+COMP/24/0103,Biology,81,35,34,45,17,Moderate Risk
+COMP/24/0104,Physics,79,97,42,99,9,Moderate Risk
+COMP/24/0105,Physics,86,39,89,68,17,Low Risk
+COMP/24/0106,Mathematics,68,63,66,50,12,Moderate Risk
+COMP/24/0107,Statistics,83,59,97,79,11,Low Risk
+COMP/24/0108,Information Technology,53,74,54,43,13,High Risk
+COMP/24/0109,Mathematics,67,93,96,66,16,Low Risk
+COMP/24/0110,Mathematics,67,68,73,50,20,Low Risk
+COMP/24/0111,Biology,94,42,91,43,16,Low Risk
+COMP/24/0112,Computer Science,82,68,52,87,18,Low Risk
+COMP/24/0113,Physics,68,98,40,48,11,Moderate Risk
+COMP/24/0114,Computer Science,77,99,45,35,18,Low Risk
+COMP/24/0115,Statistics,75,45,50,98,3,Moderate Risk
+COMP/24/0116,Mathematics,65,75,54,32,4,High Risk
+COMP/24/0117,Biology,76,100,59,36,7,High Risk
+COMP/24/0118,Statistics,63,47,80,71,20,Low Risk
+COMP/24/0119,Information Technology,78,60,36,49,1,High Risk
+COMP/24/0120,Physics,52,77,39,44,14,Moderate Risk
+COMP/24/0121,Information Technology,49,85,45,35,11,Moderate Risk
+COMP/24/0122,Biology,94,78,98,75,12,Low Risk
+COMP/24/0123,Physics,93,84,46,32,16,Moderate Risk
+COMP/24/0124,Statistics,68,46,57,45,20,Moderate Risk
+COMP/24/0125,Physics,100,42,43,94,10,Moderate Risk
+COMP/24/0126,Statistics,50,88,37,71,18,Low Risk
+COMP/24/0127,Mathematics,49,81,84,70,2,Moderate Risk
+COMP/24/0128,Physics,79,74,66,90,19,Low Risk
+COMP/24/0129,Statistics,74,95,96,75,7,Low Risk
+COMP/24/0130,Information Technology,58,43,61,60,8,Moderate Risk
+COMP/24/0131,Information Technology,47,67,56,48,11,Moderate Risk
+COMP/24/0132,Information Technology,98,76,51,90,2,Low Risk
+COMP/24/0133,Biology,88,64,88,83,3,Moderate Risk
+COMP/24/0134,Statistics,81,96,42,92,2,Moderate Risk
+COMP/24/0135,Mathematics,47,92,54,47,3,High Risk
+COMP/24/0136,Statistics,78,85,40,50,9,Low Risk
+COMP/24/0137,Information Technology,78,87,93,89,16,Low Risk
+COMP/24/0138,Computer Science,84,38,50,31,12,High Risk
+COMP/24/0139,Physics,47,47,73,72,19,Low Risk
+COMP/24/0140,Computer Science,70,80,51,91,10,Low Risk
+COMP/24/0141,Mathematics,44,69,54,95,20,Low Risk
+COMP/24/0142,Computer Science,41,88,74,45,7,Moderate Risk
+COMP/24/0143,Chemistry,42,96,54,52,2,High Risk
+COMP/24/0144,Biology,91,94,54,33,15,Low Risk
+COMP/24/0145,Physics,44,78,60,54,17,Moderate Risk
+COMP/24/0146,Chemistry,57,96,63,70,6,Moderate Risk
+COMP/24/0147,Computer Science,96,73,62,60,17,Moderate Risk
+COMP/24/0148,Statistics,54,45,76,35,12,High Risk
+COMP/24/0149,Chemistry,66,99,84,78,18,Low Risk
+COMP/24/0150,Physics,87,50,40,100,17,Moderate Risk
+COMP/24/0151,Mathematics,57,67,32,95,19,Low Risk
+COMP/24/0152,Mathematics,79,53,45,41,7,High Risk
+COMP/24/0153,Information Technology,64,87,51,50,1,High Risk
+COMP/24/0154,Mathematics,90,61,83,33,14,Moderate Risk
+COMP/24/0155,Biology,63,52,66,67,1,High Risk
+COMP/24/0156,Mathematics,47,44,50,92,15,Moderate Risk
+COMP/24/0157,Physics,91,40,64,86,3,Moderate Risk
+COMP/24/0158,Biology,96,63,77,45,1,Moderate Risk
+COMP/24/0159,Mathematics,95,80,49,40,18,Moderate Risk
+COMP/24/0160,Mathematics,81,67,70,89,4,Low Risk
+COMP/24/0161,Mathematics,63,35,35,53,2,High Risk
+COMP/24/0162,Information Technology,56,55,42,70,12,High Risk
+COMP/24/0163,Information Technology,46,63,92,65,3,High Risk
+COMP/24/0164,Chemistry,65,68,55,52,12,Moderate Risk
+COMP/24/0165,Physics,46,89,33,99,2,High Risk
+COMP/24/0166,Information Technology,89,88,84,94,18,Low Risk
+COMP/24/0167,Information Technology,52,61,51,42,2,High Risk
+COMP/24/0168,Physics,90,44,61,52,18,Moderate Risk
+COMP/24/0169,Chemistry,77,73,93,55,20,Low Risk
+COMP/24/0170,Chemistry,60,57,95,41,12,Moderate Risk
+COMP/24/0171,Information Technology,90,81,58,46,8,Low Risk
+COMP/24/0172,Information Technology,98,38,80,38,16,Moderate Risk
+COMP/24/0173,Biology,47,37,33,65,3,High Risk
+COMP/24/0174,Biology,93,85,59,54,19,Low Risk
+COMP/24/0175,Biology,67,71,91,76,10,Moderate Risk
+COMP/24/0176,Chemistry,44,79,54,72,20,Low Risk
+COMP/24/0177,Biology,50,42,74,36,20,Moderate Risk
+COMP/24/0178,Computer Science,63,90,74,44,16,Low Risk
+COMP/24/0179,Chemistry,91,84,47,85,17,Low Risk
+COMP/24/0180,Statistics,53,62,32,38,13,Moderate Risk
+COMP/24/0181,Information Technology,71,77,92,40,11,Low Risk
+COMP/24/0182,Chemistry,67,64,51,93,17,Low Risk
+COMP/24/0183,Information Technology,45,81,80,53,4,High Risk
+COMP/24/0184,Information Technology,46,38,83,30,14,Moderate Risk
+COMP/24/0185,Information Technology,79,78,42,83,9,Low Risk
+COMP/24/0186,Mathematics,87,97,78,35,3,Low Risk
+COMP/24/0187,Mathematics,65,95,79,90,20,Low Risk
+COMP/24/0188,Information Technology,61,75,40,36,9,Moderate Risk
+COMP/24/0189,Statistics,49,38,95,48,14,Moderate Risk
+COMP/24/0190,Physics,56,76,66,78,11,Moderate Risk
+COMP/24/0191,Physics,88,81,94,90,11,Low Risk
+COMP/24/0192,Physics,87,59,71,57,20,Low Risk
+COMP/24/0193,Mathematics,88,90,32,100,8,Moderate Risk
+COMP/24/0194,Biology,82,56,49,49,5,High Risk
+COMP/24/0195,Information Technology,46,58,78,77,8,Moderate Risk
+COMP/24/0196,Computer Science,55,39,75,38,18,Moderate Risk
+COMP/24/0197,Physics,82,42,80,96,17,Low Risk
+COMP/24/0198,Chemistry,71,88,87,60,3,Low Risk
+COMP/24/0199,Computer Science,63,92,36,73,1,Moderate Risk
+COMP/24/0200,Information Technology,63,89,30,31,19,Low Risk
+COMP/24/0201,Chemistry,56,37,60,94,20,Moderate Risk
+COMP/24/0202,Biology,49,76,58,47,19,Low Risk
+COMP/24/0203,Statistics,73,76,46,81,4,Moderate Risk
+COMP/24/0204,Mathematics,75,87,96,51,2,Moderate Risk
+COMP/24/0205,Chemistry,47,95,45,61,7,Moderate Risk
+COMP/24/0206,Chemistry,65,88,56,31,12,Moderate Risk
+COMP/24/0207,Statistics,85,47,89,61,3,Moderate Risk
+COMP/24/0208,Statistics,74,43,40,63,10,Moderate Risk
+COMP/24/0209,Statistics,57,38,84,62,9,Moderate Risk
+COMP/24/0210,Information Technology,94,55,91,50,3,Low Risk
+COMP/24/0211,Physics,44,76,64,96,11,Moderate Risk
+COMP/24/0212,Statistics,60,66,83,95,16,Low Risk
+COMP/24/0213,Information Technology,98,99,50,83,2,Moderate Risk
+COMP/24/0214,Biology,50,59,90,92,14,Low Risk
+COMP/24/0215,Mathematics,65,87,76,96,17,Low Risk
+COMP/24/0216,Information Technology,46,75,41,47,9,Moderate Risk
+COMP/24/0217,Biology,52,73,62,98,2,Moderate Risk
+COMP/24/0218,Information Technology,88,85,97,40,12,Low Risk
+COMP/24/0219,Biology,85,86,69,97,18,Low Risk
+COMP/24/0220,Physics,82,59,86,69,6,Moderate Risk
+COMP/24/0221,Computer Science,56,41,65,40,20,Moderate Risk
+COMP/24/0222,Mathematics,88,46,83,42,9,Moderate Risk
+COMP/24/0223,Computer Science,89,48,100,37,11,Moderate Risk
+COMP/24/0224,Statistics,95,72,94,96,18,Low Risk
+COMP/24/0225,Biology,59,46,37,33,9,High Risk
+COMP/24/0226,Biology,44,72,88,37,20,Low Risk
+COMP/24/0227,Information Technology,81,72,78,75,6,Low Risk
+COMP/24/0228,Mathematics,82,88,30,31,16,Moderate Risk
+COMP/24/0229,Chemistry,44,70,42,59,11,High Risk
+COMP/24/0230,Biology,73,40,62,100,20,Low Risk
+COMP/24/0231,Computer Science,93,81,36,77,16,Moderate Risk
+COMP/24/0232,Chemistry,67,86,76,72,5,Moderate Risk
+COMP/24/0233,Computer Science,70,41,49,48,18,Low Risk
+COMP/24/0234,Statistics,79,66,52,33,9,Moderate Risk
+COMP/24/0235,Statistics,66,98,53,50,9,Moderate Risk
+COMP/24/0236,Chemistry,73,61,36,84,11,Low Risk
+COMP/24/0237,Information Technology,88,89,100,63,14,Low Risk
+COMP/24/0238,Physics,84,50,48,50,5,Moderate Risk
+COMP/24/0239,Biology,48,77,60,96,4,Low Risk
+COMP/24/0240,Physics,88,75,93,42,9,Moderate Risk
+COMP/24/0241,Statistics,74,79,46,40,2,High Risk
+COMP/24/0242,Information Technology,66,49,77,70,18,Moderate Risk
+COMP/24/0243,Mathematics,76,53,58,48,8,Moderate Risk
+COMP/24/0244,Statistics,45,54,63,95,14,Moderate Risk
+COMP/24/0245,Biology,53,62,90,56,4,Moderate Risk
+COMP/24/0246,Computer Science,71,93,41,76,18,Low Risk
+COMP/24/0247,Mathematics,74,53,92,80,18,Low Risk
+COMP/24/0248,Information Technology,74,72,90,65,8,Moderate Risk
+COMP/24/0249,Physics,98,90,96,60,4,Moderate Risk
+COMP/24/0250,Statistics,62,60,44,82,1,High Risk
+COMP/24/0251,Statistics,94,46,44,96,16,Low Risk
+COMP/24/0252,Information Technology,58,40,51,83,11,Moderate Risk
+COMP/24/0253,Biology,83,99,93,98,20,Low Risk
+COMP/24/0254,Statistics,63,64,65,61,11,Moderate Risk
+COMP/24/0255,Physics,96,78,32,87,14,Low Risk
+COMP/24/0256,Computer Science,93,97,64,77,9,Moderate Risk
+COMP/24/0257,Mathematics,83,60,83,48,10,Moderate Risk
+COMP/24/0258,Biology,69,78,30,77,3,Moderate Risk
+COMP/24/0259,Biology,41,96,90,67,2,Moderate Risk
+COMP/24/0260,Information Technology,99,78,63,97,12,Low Risk
+COMP/24/0261,Physics,62,96,99,44,16,Low Risk
+COMP/24/0262,Mathematics,49,68,81,44,11,Moderate Risk
+COMP/24/0263,Chemistry,64,96,76,43,4,Low Risk
+COMP/24/0264,Statistics,92,55,84,44,6,Moderate Risk
+COMP/24/0265,Statistics,50,73,69,38,17,Moderate Risk
+COMP/24/0266,Physics,51,38,63,100,12,Low Risk
+COMP/24/0267,Computer Science,67,68,50,84,2,Moderate Risk
+COMP/24/0268,Physics,95,37,53,69,8,High Risk
+COMP/24/0269,Computer Science,62,97,82,64,19,Low Risk
+COMP/24/0270,Mathematics,49,60,32,64,2,High Risk
+COMP/24/0271,Biology,52,66,73,75,11,Low Risk
+COMP/24/0272,Mathematics,61,70,77,97,14,Low Risk
+COMP/24/0273,Mathematics,72,91,63,88,4,Moderate Risk
+COMP/24/0274,Mathematics,77,39,67,75,9,Moderate Risk
+COMP/24/0275,Mathematics,96,65,37,43,14,Moderate Risk
+COMP/24/0276,Physics,53,77,53,79,9,Moderate Risk
+COMP/24/0277,Mathematics,46,76,62,77,15,Low Risk
+COMP/24/0278,Information Technology,56,52,98,31,2,High Risk
+COMP/24/0279,Mathematics,74,52,33,44,11,Moderate Risk
+COMP/24/0280,Mathematics,83,91,67,52,20,Low Risk
+COMP/24/0281,Mathematics,100,94,47,56,15,Low Risk
+COMP/24/0282,Chemistry,85,61,88,76,14,Low Risk
+COMP/24/0283,Chemistry,79,61,88,90,6,Low Risk
+COMP/24/0284,Biology,42,87,83,47,12,Low Risk
+COMP/24/0285,Statistics,70,44,48,56,1,High Risk
+COMP/24/0286,Computer Science,95,84,37,39,8,Moderate Risk
+COMP/24/0287,Computer Science,76,72,84,81,5,Low Risk
+COMP/24/0288,Chemistry,78,48,100,40,17,Low Risk
+COMP/24/0289,Chemistry,52,58,65,33,10,Moderate Risk
+COMP/24/0290,Chemistry,82,82,100,36,19,Low Risk
+COMP/24/0291,Physics,50,46,35,56,17,Moderate Risk
+COMP/24/0292,Statistics,95,80,39,57,3,High Risk
+COMP/24/0293,Physics,99,72,70,87,15,Low Risk
+COMP/24/0294,Computer Science,83,52,39,53,19,Low Risk
+COMP/24/0295,Mathematics,72,54,86,37,19,Low Risk
+COMP/24/0296,Biology,83,79,69,99,1,Low Risk
+COMP/24/0297,Computer Science,76,97,35,66,16,Low Risk
+COMP/24/0298,Information Technology,75,66,87,61,2,Moderate Risk
+COMP/24/0299,Computer Science,99,39,90,95,15,Low Risk
+COMP/24/0300,Chemistry,79,70,95,57,16,Low Risk
+COMP/24/0301,Physics,68,73,61,31,3,Moderate Risk
+COMP/24/0302,Information Technology,79,93,74,32,18,Low Risk
+COMP/24/0303,Mathematics,60,44,42,41,7,High Risk
+COMP/24/0304,Information Technology,70,50,93,45,6,Moderate Risk
+COMP/24/0305,Computer Science,92,71,31,31,4,High Risk
+COMP/24/0306,Biology,59,98,61,85,18,Low Risk
+COMP/24/0307,Chemistry,48,86,72,68,2,Moderate Risk
+COMP/24/0308,Statistics,71,38,42,99,20,Low Risk
+COMP/24/0309,Mathematics,63,97,64,50,10,Moderate Risk
+COMP/24/0310,Biology,86,61,90,43,20,Low Risk
+COMP/24/0311,Physics,76,38,59,86,12,Moderate Risk
+COMP/24/0312,Physics,45,61,32,83,14,Moderate Risk
+COMP/24/0313,Computer Science,87,66,30,79,4,Moderate Risk
+COMP/24/0314,Mathematics,80,46,51,53,8,Moderate Risk
+COMP/24/0315,Chemistry,51,96,96,77,7,Low Risk
+COMP/24/0316,Biology,52,50,65,73,2,High Risk
+COMP/24/0317,Statistics,52,100,78,89,5,Moderate Risk
+COMP/24/0318,Biology,58,40,43,93,19,Low Risk
+COMP/24/0319,Statistics,73,74,43,88,1,High Risk
+COMP/24/0320,Chemistry,88,90,94,33,13,Moderate Risk
+COMP/24/0321,Mathematics,60,63,73,36,10,Moderate Risk
+COMP/24/0322,Information Technology,52,49,70,41,8,High Risk
+COMP/24/0323,Computer Science,82,54,74,91,17,Low Risk
+COMP/24/0324,Chemistry,56,50,66,63,16,Low Risk
+COMP/24/0325,Information Technology,42,36,55,42,3,High Risk
+COMP/24/0326,Mathematics,89,37,87,47,15,Low Risk
+COMP/24/0327,Information Technology,67,63,40,83,3,High Risk
+COMP/24/0328,Physics,79,76,87,70,6,Low Risk
+COMP/24/0329,Biology,77,84,39,64,17,Low Risk
+COMP/24/0330,Computer Science,44,86,99,100,1,Low Risk
+COMP/24/0331,Mathematics,91,71,100,42,17,Low Risk
+COMP/24/0332,Mathematics,41,85,60,82,6,Moderate Risk
+COMP/24/0333,Physics,46,68,36,44,16,High Risk
+COMP/24/0334,Chemistry,49,40,78,78,20,Low Risk
+COMP/24/0335,Statistics,97,53,77,60,15,Low Risk
+COMP/24/0336,Physics,65,51,39,81,1,High Risk
+COMP/24/0337,Statistics,78,70,61,70,14,Low Risk
+COMP/24/0338,Biology,98,42,97,44,19,Moderate Risk
+COMP/24/0339,Computer Science,40,38,51,30,12,High Risk
+COMP/24/0340,Computer Science,72,99,86,30,1,Moderate Risk
+COMP/24/0341,Statistics,98,84,67,68,19,Low Risk
+COMP/24/0342,Information Technology,89,53,59,95,15,Low Risk
+COMP/24/0343,Computer Science,70,91,48,65,9,Moderate Risk
+COMP/24/0344,Physics,99,48,57,62,10,Low Risk
+COMP/24/0345,Statistics,95,77,77,42,18,Low Risk
+COMP/24/0346,Physics,40,98,30,93,7,Moderate Risk
+COMP/24/0347,Computer Science,47,47,96,90,12,Moderate Risk
+COMP/24/0348,Mathematics,78,78,89,56,2,Moderate Risk
+COMP/24/0349,Chemistry,63,71,65,81,17,Low Risk
+COMP/24/0350,Information Technology,95,65,59,43,11,Low Risk
+COMP/24/0351,Physics,67,99,52,66,8,Low Risk
+COMP/24/0352,Statistics,50,84,89,48,2,Moderate Risk
+COMP/24/0353,Biology,44,89,30,86,16,Low Risk
+COMP/24/0354,Chemistry,72,56,34,76,3,Moderate Risk
+COMP/24/0355,Mathematics,96,89,83,39,17,Low Risk
+COMP/24/0356,Information Technology,84,63,91,49,14,Low Risk
+COMP/24/0357,Chemistry,91,51,33,42,2,High Risk
+COMP/24/0358,Mathematics,44,69,52,71,20,Moderate Risk
+COMP/24/0359,Chemistry,56,77,46,75,19,Low Risk
+COMP/24/0360,Information Technology,74,87,97,56,11,Moderate Risk
+COMP/24/0361,Physics,65,57,54,78,10,Low Risk
+COMP/24/0362,Mathematics,52,96,71,64,8,Low Risk
+COMP/24/0363,Computer Science,71,71,42,94,9,Moderate Risk
+COMP/24/0364,Physics,95,90,66,66,3,Moderate Risk
+COMP/24/0365,Computer Science,72,92,99,41,7,Moderate Risk
+COMP/24/0366,Physics,68,40,47,32,18,Moderate Risk
+COMP/24/0367,Statistics,59,98,66,50,12,Moderate Risk
+COMP/24/0368,Mathematics,100,92,35,69,19,Low Risk
+COMP/24/0369,Chemistry,75,66,68,73,4,Moderate Risk
+COMP/24/0370,Computer Science,52,96,55,82,3,Moderate Risk
+COMP/24/0371,Information Technology,97,39,82,84,4,Moderate Risk
+COMP/24/0372,Information Technology,58,77,43,75,18,Low Risk
+COMP/24/0373,Mathematics,45,36,33,70,5,High Risk
+COMP/24/0374,Computer Science,91,86,98,83,15,Low Risk
+COMP/24/0375,Chemistry,70,69,63,62,12,Moderate Risk
+COMP/24/0376,Physics,78,96,64,52,10,Moderate Risk
+COMP/24/0377,Statistics,79,63,97,56,15,Low Risk
+COMP/24/0378,Mathematics,56,47,53,86,13,Low Risk
+COMP/24/0379,Chemistry,65,73,38,30,18,Moderate Risk
+COMP/24/0380,Physics,45,55,95,47,15,Low Risk
+COMP/24/0381,Statistics,92,80,41,97,10,Moderate Risk
+COMP/24/0382,Computer Science,61,50,69,70,7,High Risk
+COMP/24/0383,Statistics,44,42,51,74,16,Low Risk
+COMP/24/0384,Chemistry,80,66,60,89,9,Low Risk
+COMP/24/0385,Chemistry,84,87,31,81,18,Low Risk
+COMP/24/0386,Information Technology,96,85,78,77,4,Low Risk
+COMP/24/0387,Mathematics,84,50,78,82,5,Moderate Risk
+COMP/24/0388,Chemistry,52,72,48,95,16,Moderate Risk
+COMP/24/0389,Biology,71,58,91,63,17,Low Risk
+COMP/24/0390,Biology,84,97,51,35,19,Low Risk
+COMP/24/0391,Statistics,61,61,95,93,19,Low Risk
+COMP/24/0392,Physics,46,75,60,61,16,Low Risk
+COMP/24/0393,Physics,60,80,70,91,9,Low Risk
+COMP/24/0394,Biology,93,49,67,71,5,High Risk
+COMP/24/0395,Computer Science,98,55,93,83,6,Low Risk
+COMP/24/0396,Information Technology,81,53,53,50,2,High Risk
+COMP/24/0397,Mathematics,73,84,41,95,10,Moderate Risk
+COMP/24/0398,Chemistry,51,97,48,51,19,Low Risk
+COMP/24/0399,Chemistry,51,69,40,69,12,Moderate Risk
+COMP/24/0400,Chemistry,56,69,39,35,3,Moderate Risk
+COMP/24/0401,Physics,70,50,62,68,9,Low Risk
+COMP/24/0402,Biology,78,69,40,69,19,Moderate Risk
+COMP/24/0403,Mathematics,56,55,39,46,2,High Risk
+COMP/24/0404,Biology,61,58,77,34,18,Low Risk
+COMP/24/0405,Biology,90,71,53,34,14,Moderate Risk
+COMP/24/0406,Mathematics,89,35,48,54,18,Moderate Risk
+COMP/24/0407,Biology,84,37,80,96,1,Moderate Risk
+COMP/24/0408,Computer Science,77,52,48,98,3,Moderate Risk
+COMP/24/0409,Mathematics,44,94,32,38,5,High Risk
+COMP/24/0410,Physics,69,68,86,46,11,Moderate Risk
+COMP/24/0411,Statistics,64,100,53,47,6,Moderate Risk
+COMP/24/0412,Information Technology,65,62,35,80,16,Low Risk
+COMP/24/0413,Biology,62,43,84,40,6,High Risk
+COMP/24/0414,Biology,88,61,39,86,17,Moderate Risk
+COMP/24/0415,Physics,99,77,37,33,7,Moderate Risk
+COMP/24/0416,Biology,40,71,67,97,13,Low Risk
+COMP/24/0417,Biology,91,55,68,78,4,Low Risk
+COMP/24/0418,Chemistry,96,45,67,61,8,Low Risk
+COMP/24/0419,Physics,90,92,81,60,9,Low Risk
+COMP/24/0420,Information Technology,43,81,42,56,15,Moderate Risk
+COMP/24/0421,Statistics,54,98,39,52,2,High Risk
+COMP/24/0422,Biology,48,39,40,66,6,High Risk
+COMP/24/0423,Information Technology,81,56,98,89,13,Low Risk
+COMP/24/0424,Statistics,58,98,63,88,13,Moderate Risk
+COMP/24/0425,Biology,54,76,34,82,5,Moderate Risk
+COMP/24/0426,Computer Science,95,52,92,66,14,Low Risk
+COMP/24/0427,Computer Science,97,77,67,61,7,Low Risk
+COMP/24/0428,Computer Science,87,40,40,94,7,Moderate Risk
+COMP/24/0429,Information Technology,53,96,32,62,10,Moderate Risk
+COMP/24/0430,Mathematics,75,80,64,59,5,Moderate Risk
+COMP/24/0431,Statistics,93,42,36,65,17,Low Risk
+COMP/24/0432,Mathematics,71,66,52,46,17,Low Risk
+COMP/24/0433,Physics,58,100,41,73,19,Moderate Risk
+COMP/24/0434,Physics,95,40,55,43,11,High Risk
+COMP/24/0435,Physics,95,38,94,77,14,Low Risk
+COMP/24/0436,Physics,83,48,32,78,2,Moderate Risk
+COMP/24/0437,Physics,87,73,76,42,20,Low Risk
+COMP/24/0438,Biology,41,63,36,38,6,High Risk
+COMP/24/0439,Statistics,72,77,32,87,11,Low Risk
+COMP/24/0440,Computer Science,61,62,41,68,5,Moderate Risk
+COMP/24/0441,Mathematics,78,71,62,97,7,Moderate Risk
+COMP/24/0442,Biology,86,87,93,65,1,Moderate Risk
+COMP/24/0443,Physics,91,86,67,46,5,Moderate Risk
+COMP/24/0444,Chemistry,61,96,92,39,19,Low Risk
+COMP/24/0445,Chemistry,82,58,44,36,10,Moderate Risk
+COMP/24/0446,Mathematics,69,77,63,46,8,Moderate Risk
+COMP/24/0447,Mathematics,63,45,57,57,9,Moderate Risk
+COMP/24/0448,Statistics,66,74,73,39,13,Moderate Risk
+COMP/24/0449,Statistics,42,49,57,87,3,High Risk
+COMP/24/0450,Physics,57,40,84,74,1,High Risk
+COMP/24/0451,Mathematics,54,35,84,42,6,High Risk
+COMP/24/0452,Chemistry,48,53,44,78,17,Low Risk
+COMP/24/0453,Physics,65,73,95,85,4,Low Risk
+COMP/24/0454,Biology,44,60,83,38,8,High Risk
+COMP/24/0455,Chemistry,61,45,89,54,20,Moderate Risk
+COMP/24/0456,Computer Science,91,100,89,54,17,Low Risk
+COMP/24/0457,Computer Science,56,65,56,94,2,High Risk
+COMP/24/0458,Statistics,68,45,38,78,7,Moderate Risk
+COMP/24/0459,Statistics,100,75,95,57,12,Low Risk
+COMP/24/0460,Information Technology,58,43,77,53,9,Moderate Risk
+COMP/24/0461,Computer Science,98,80,46,85,6,Moderate Risk
+COMP/24/0462,Information Technology,91,70,39,54,9,Low Risk
+COMP/24/0463,Statistics,86,57,72,48,9,Moderate Risk
+COMP/24/0464,Physics,46,82,63,68,18,Low Risk
+COMP/24/0465,Information Technology,50,84,92,86,6,Moderate Risk
+COMP/24/0466,Computer Science,78,60,76,55,13,Low Risk
+COMP/24/0467,Information Technology,78,75,87,44,17,Low Risk
+COMP/24/0468,Mathematics,66,56,51,84,2,Moderate Risk
+COMP/24/0469,Mathematics,94,83,66,77,4,Moderate Risk
+COMP/24/0470,Chemistry,49,65,42,94,7,High Risk
+COMP/24/0471,Biology,73,49,69,60,15,Moderate Risk
+COMP/24/0472,Statistics,49,44,68,31,5,High Risk
+COMP/24/0473,Physics,43,58,84,85,2,Moderate Risk
+COMP/24/0474,Statistics,93,91,83,96,1,Low Risk
+COMP/24/0475,Statistics,46,53,59,40,18,High Risk
+COMP/24/0476,Computer Science,91,37,65,61,4,Moderate Risk
+COMP/24/0477,Biology,79,58,83,98,9,Low Risk
+COMP/24/0478,Information Technology,94,50,73,96,10,Low Risk
+COMP/24/0479,Chemistry,69,56,77,54,18,Moderate Risk
+COMP/24/0480,Statistics,55,49,78,67,3,High Risk
+COMP/24/0481,Biology,80,94,90,74,16,Low Risk
+COMP/24/0482,Information Technology,72,55,67,75,7,Moderate Risk
+COMP/24/0483,Mathematics,64,66,89,46,11,High Risk
+COMP/24/0484,Information Technology,83,39,44,98,16,Low Risk
+COMP/24/0485,Biology,80,95,79,60,11,Low Risk
+COMP/24/0486,Mathematics,84,39,67,98,1,Moderate Risk
+COMP/24/0487,Biology,43,63,70,72,12,Moderate Risk
+COMP/24/0488,Chemistry,78,82,82,90,16,Low Risk
+COMP/24/0489,Statistics,80,65,48,65,6,Moderate Risk
+COMP/24/0490,Statistics,76,54,35,63,6,Moderate Risk
+COMP/24/0491,Information Technology,85,100,30,86,19,Low Risk
+COMP/24/0492,Statistics,78,70,49,84,4,Moderate Risk
+COMP/24/0493,Physics,81,49,73,98,14,Low Risk
+COMP/24/0494,Physics,81,83,42,98,14,Moderate Risk
+COMP/24/0495,Biology,53,42,35,80,16,Moderate Risk
+COMP/24/0496,Physics,69,48,70,40,18,Low Risk
+COMP/24/0497,Computer Science,94,36,49,59,10,Moderate Risk
+COMP/24/0498,Information Technology,54,55,66,99,13,Low Risk
+COMP/24/0499,Physics,92,46,32,37,3,High Risk
+COMP/24/0500,Mathematics,49,99,67,35,2,High Risk
+COMP/24/0501,Information Technology,95,79,40,77,15,Low Risk
+COMP/24/0502,Mathematics,64,44,47,93,11,Moderate Risk
+COMP/24/0503,Statistics,52,79,33,53,18,Low Risk
+COMP/24/0504,Physics,42,100,34,56,7,High Risk
+COMP/24/0505,Computer Science,45,94,94,99,15,Low Risk
+COMP/24/0506,Statistics,93,99,51,69,13,Moderate Risk
+COMP/24/0507,Physics,48,35,98,61,9,Moderate Risk
+COMP/24/0508,Physics,58,90,71,46,13,Moderate Risk
+COMP/24/0509,Computer Science,48,78,70,78,11,Low Risk
+COMP/24/0510,Physics,69,52,98,85,7,Moderate Risk
+COMP/24/0511,Mathematics,81,42,37,63,9,High Risk
+COMP/24/0512,Physics,54,52,69,41,4,High Risk
+COMP/24/0513,Information Technology,92,55,79,63,16,Low Risk
+COMP/24/0514,Physics,78,63,61,38,7,High Risk
+COMP/24/0515,Chemistry,52,58,65,53,18,Moderate Risk
+COMP/24/0516,Mathematics,49,61,73,90,12,Moderate Risk
+COMP/24/0517,Information Technology,45,80,31,68,5,High Risk
+COMP/24/0518,Biology,61,44,68,50,2,High Risk
+COMP/24/0519,Information Technology,87,38,100,61,6,Low Risk
+COMP/24/0520,Information Technology,54,85,42,30,17,Moderate Risk
+COMP/24/0521,Computer Science,98,40,75,71,18,Low Risk
+COMP/24/0522,Statistics,53,83,36,87,12,Moderate Risk
+COMP/24/0523,Computer Science,64,86,87,76,16,Low Risk
+COMP/24/0524,Physics,94,74,58,75,1,High Risk
+COMP/24/0525,Computer Science,49,81,46,35,11,Moderate Risk
+COMP/24/0526,Statistics,54,40,30,51,4,High Risk
+COMP/24/0527,Information Technology,100,75,80,44,15,Low Risk
+COMP/24/0528,Biology,90,99,43,50,4,High Risk
+COMP/24/0529,Mathematics,94,98,37,81,7,Moderate Risk
+COMP/24/0530,Statistics,75,49,100,36,17,Moderate Risk
+COMP/24/0531,Mathematics,93,62,42,66,17,Low Risk
+COMP/24/0532,Biology,86,84,74,39,15,Low Risk
+COMP/24/0533,Physics,58,91,62,89,16,Low Risk
+COMP/24/0534,Mathematics,50,74,93,95,19,Low Risk
+COMP/24/0535,Physics,100,96,62,49,15,Low Risk
+COMP/24/0536,Mathematics,96,36,92,50,3,Moderate Risk
+COMP/24/0537,Statistics,89,54,69,94,17,Low Risk
+COMP/24/0538,Statistics,42,93,97,32,20,Low Risk
+COMP/24/0539,Computer Science,93,41,98,75,9,Low Risk
+COMP/24/0540,Biology,57,40,62,55,14,Moderate Risk
+COMP/24/0541,Biology,97,46,51,48,20,Moderate Risk
+COMP/24/0542,Biology,50,78,35,62,20,Low Risk
+COMP/24/0543,Mathematics,93,94,43,42,18,Low Risk
+COMP/24/0544,Mathematics,44,37,56,55,2,High Risk
+COMP/24/0545,Physics,83,58,98,87,14,Low Risk
+COMP/24/0546,Biology,76,37,32,47,12,High Risk
+COMP/24/0547,Chemistry,72,82,88,98,19,Low Risk
+COMP/24/0548,Biology,97,36,35,41,5,Moderate Risk
+COMP/24/0549,Physics,96,48,45,100,18,Low Risk
+COMP/24/0550,Statistics,55,52,87,63,1,High Risk
+COMP/24/0551,Information Technology,67,60,44,63,8,High Risk
+COMP/24/0552,Chemistry,82,81,62,80,16,Low Risk
+COMP/24/0553,Computer Science,50,91,76,59,2,Moderate Risk
+COMP/24/0554,Biology,87,85,58,78,15,Low Risk
+COMP/24/0555,Physics,40,80,55,64,12,Moderate Risk
+COMP/24/0556,Statistics,43,67,42,97,8,Low Risk
+COMP/24/0557,Mathematics,92,92,41,91,7,Low Risk
+COMP/24/0558,Computer Science,92,88,85,93,19,Low Risk
+COMP/24/0559,Computer Science,100,57,53,63,1,Moderate Risk
+COMP/24/0560,Information Technology,50,92,95,67,11,Low Risk
+COMP/24/0561,Biology,82,74,45,70,14,Moderate Risk
+COMP/24/0562,Physics,70,36,72,94,10,Moderate Risk
+COMP/24/0563,Physics,58,42,34,63,3,High Risk
+COMP/24/0564,Biology,64,35,88,84,3,Moderate Risk
+COMP/24/0565,Chemistry,60,58,88,52,9,Moderate Risk
+COMP/24/0566,Mathematics,53,41,75,81,2,Moderate Risk
+COMP/24/0567,Computer Science,44,48,91,48,3,High Risk
+COMP/24/0568,Computer Science,63,88,81,88,17,Low Risk
+COMP/24/0569,Biology,51,47,35,76,3,High Risk
+COMP/24/0570,Chemistry,97,95,93,62,20,Low Risk
+COMP/24/0571,Biology,90,38,87,89,5,Moderate Risk
+COMP/24/0572,Mathematics,71,49,50,78,12,Moderate Risk
+COMP/24/0573,Computer Science,40,75,92,48,8,Moderate Risk
+COMP/24/0574,Biology,40,40,40,57,1,High Risk
+COMP/24/0575,Information Technology,45,64,41,68,7,High Risk
+COMP/24/0576,Mathematics,86,81,89,74,10,Low Risk
+COMP/24/0577,Mathematics,93,73,61,50,12,Moderate Risk
+COMP/24/0578,Mathematics,79,80,63,34,20,Moderate Risk
+COMP/24/0579,Information Technology,93,90,48,89,17,Low Risk
+COMP/24/0580,Biology,47,39,83,83,4,High Risk
+COMP/24/0581,Information Technology,79,79,72,78,4,Moderate Risk
+COMP/24/0582,Mathematics,67,60,73,86,14,Moderate Risk
+COMP/24/0583,Physics,66,39,65,74,6,Moderate Risk
+COMP/24/0584,Chemistry,97,35,40,60,10,Moderate Risk
+COMP/24/0585,Chemistry,45,89,82,100,9,Low Risk
+COMP/24/0586,Chemistry,40,95,74,55,2,Moderate Risk
+COMP/24/0587,Biology,69,89,31,66,11,Low Risk
+COMP/24/0588,Biology,71,89,41,83,19,Low Risk
+COMP/24/0589,Physics,72,99,74,59,14,Low Risk
+COMP/24/0590,Mathematics,53,37,79,60,20,Low Risk
+COMP/24/0591,Computer Science,74,69,46,33,5,High Risk
+COMP/24/0592,Physics,55,87,72,46,5,High Risk
+COMP/24/0593,Physics,70,49,86,68,2,Moderate Risk
+COMP/24/0594,Statistics,83,65,80,61,12,Moderate Risk
+COMP/24/0595,Statistics,49,78,36,91,10,Moderate Risk
+COMP/24/0596,Mathematics,83,98,90,96,17,Low Risk
+COMP/24/0597,Statistics,86,92,35,47,20,Moderate Risk
+COMP/24/0598,Physics,54,64,96,60,8,Low Risk
+COMP/24/0599,Biology,92,36,60,69,13,Moderate Risk
+COMP/24/0600,Mathematics,46,58,34,35,1,High Risk
+COMP/24/0601,Mathematics,75,44,81,98,18,Low Risk
+COMP/24/0602,Mathematics,92,61,34,63,19,Low Risk
+COMP/24/0603,Chemistry,57,97,48,60,12,Low Risk
+COMP/24/0604,Physics,84,51,53,59,8,Moderate Risk
+COMP/24/0605,Physics,46,92,42,85,16,Moderate Risk
+COMP/24/0606,Biology,51,69,45,81,20,Low Risk
+COMP/24/0607,Chemistry,58,85,74,30,14,Moderate Risk
+COMP/24/0608,Biology,65,49,61,71,20,Low Risk
+COMP/24/0609,Computer Science,63,66,69,82,19,Low Risk
+COMP/24/0610,Statistics,67,35,47,83,15,Moderate Risk
+COMP/24/0611,Biology,46,61,93,70,3,Moderate Risk
+COMP/24/0612,Biology,95,41,99,96,9,Low Risk
+COMP/24/0613,Statistics,78,94,85,34,20,Low Risk
+COMP/24/0614,Information Technology,93,77,53,68,6,Low Risk
+COMP/24/0615,Biology,67,93,40,85,1,Low Risk
+COMP/24/0616,Chemistry,70,99,100,44,16,Low Risk
+COMP/24/0617,Computer Science,62,75,77,71,10,Moderate Risk
+COMP/24/0618,Information Technology,98,79,36,47,4,Moderate Risk
+COMP/24/0619,Chemistry,53,65,45,96,20,Moderate Risk
+COMP/24/0620,Computer Science,61,93,38,67,9,Moderate Risk
+COMP/24/0621,Biology,41,79,79,94,2,Moderate Risk
+COMP/24/0622,Information Technology,48,75,67,54,5,High Risk
+COMP/24/0623,Computer Science,96,100,95,73,5,Low Risk
+COMP/24/0624,Statistics,43,56,87,70,19,Moderate Risk
+COMP/24/0625,Physics,42,54,39,69,7,High Risk
+COMP/24/0626,Statistics,66,64,55,90,13,Low Risk
+COMP/24/0627,Mathematics,89,81,68,79,12,Low Risk
+COMP/24/0628,Statistics,40,92,76,76,7,Low Risk
+COMP/24/0629,Computer Science,69,43,30,40,19,Low Risk
+COMP/24/0630,Chemistry,98,93,57,57,14,Low Risk
+COMP/24/0631,Mathematics,91,94,80,33,12,Low Risk
+COMP/24/0632,Statistics,78,82,59,32,20,Low Risk
+COMP/24/0633,Statistics,97,43,63,44,7,Moderate Risk
+COMP/24/0634,Mathematics,47,91,54,43,20,Moderate Risk
+COMP/24/0635,Physics,83,88,95,70,4,Low Risk
+COMP/24/0636,Computer Science,58,73,65,59,8,Low Risk
+COMP/24/0637,Statistics,69,74,63,62,6,Moderate Risk
+COMP/24/0638,Computer Science,42,58,31,95,10,Low Risk
+COMP/24/0639,Computer Science,92,43,93,59,19,Moderate Risk
+COMP/24/0640,Biology,63,65,68,75,2,Moderate Risk
+COMP/24/0641,Information Technology,74,50,97,51,1,High Risk
+COMP/24/0642,Chemistry,62,98,38,57,4,Moderate Risk
+COMP/24/0643,Chemistry,67,95,31,46,13,Moderate Risk
+COMP/24/0644,Computer Science,89,95,95,78,19,Low Risk
+COMP/24/0645,Mathematics,63,56,62,30,17,Moderate Risk
+COMP/24/0646,Mathematics,88,93,61,69,10,Moderate Risk
+COMP/24/0647,Information Technology,69,35,41,62,8,Moderate Risk
+COMP/24/0648,Physics,67,73,63,85,11,Low Risk
+COMP/24/0649,Statistics,59,70,58,72,15,Moderate Risk
+COMP/24/0650,Statistics,84,99,87,76,8,Low Risk
+COMP/24/0651,Information Technology,42,100,71,75,8,Moderate Risk
+COMP/24/0652,Statistics,80,35,87,75,18,Low Risk
+COMP/24/0653,Mathematics,82,80,39,59,18,Low Risk
+COMP/24/0654,Biology,82,47,49,62,3,High Risk
+COMP/24/0655,Computer Science,78,80,57,36,10,Moderate Risk
+COMP/24/0656,Mathematics,56,60,87,75,17,Low Risk
+COMP/24/0657,Computer Science,55,83,83,76,13,Low Risk
+COMP/24/0658,Biology,93,57,30,97,8,Moderate Risk
+COMP/24/0659,Statistics,100,38,39,54,12,Moderate Risk
+COMP/24/0660,Statistics,74,60,67,40,20,Low Risk
+COMP/24/0661,Computer Science,84,42,36,30,9,High Risk
+COMP/24/0662,Computer Science,95,41,52,100,2,Low Risk
+COMP/24/0663,Chemistry,52,39,76,100,8,Moderate Risk
+COMP/24/0664,Computer Science,48,37,69,91,1,High Risk
+COMP/24/0665,Information Technology,83,45,33,46,6,Moderate Risk
+COMP/24/0666,Chemistry,72,82,59,43,16,Low Risk
+COMP/24/0667,Biology,84,90,44,78,2,Moderate Risk
+COMP/24/0668,Computer Science,76,62,44,100,6,Moderate Risk
+COMP/24/0669,Chemistry,80,86,43,49,14,Moderate Risk
+COMP/24/0670,Biology,61,69,62,81,5,Moderate Risk
+COMP/24/0671,Chemistry,52,76,48,48,3,High Risk
+COMP/24/0672,Information Technology,72,36,90,97,13,Low Risk
+COMP/24/0673,Chemistry,64,98,42,65,6,Moderate Risk
+COMP/24/0674,Computer Science,61,65,63,76,8,Moderate Risk
+COMP/24/0675,Statistics,47,79,94,73,20,Low Risk
+COMP/24/0676,Chemistry,82,58,83,51,6,High Risk
+COMP/24/0677,Statistics,87,49,68,95,13,Low Risk
+COMP/24/0678,Statistics,65,81,30,72,17,Moderate Risk
+COMP/24/0679,Biology,56,38,45,85,9,Moderate Risk
+COMP/24/0680,Statistics,96,92,53,47,17,Low Risk
+COMP/24/0681,Statistics,69,59,47,64,11,Moderate Risk
+COMP/24/0682,Biology,49,46,70,63,13,Moderate Risk
+COMP/24/0683,Information Technology,55,49,100,33,1,High Risk
+COMP/24/0684,Chemistry,69,94,53,36,12,Moderate Risk
+COMP/24/0685,Biology,95,68,75,64,11,Low Risk
+COMP/24/0686,Mathematics,96,70,65,77,7,Moderate Risk
+COMP/24/0687,Statistics,90,70,66,56,8,Moderate Risk
+COMP/24/0688,Physics,69,86,56,69,5,High Risk
+COMP/24/0689,Information Technology,68,58,30,44,17,Moderate Risk
+COMP/24/0690,Physics,74,66,63,94,9,Low Risk
+COMP/24/0691,Information Technology,41,92,38,89,20,Moderate Risk
+COMP/24/0692,Mathematics,82,52,81,63,10,Low Risk
+COMP/24/0693,Physics,53,80,38,55,6,Moderate Risk
+COMP/24/0694,Physics,68,47,33,78,16,Moderate Risk
+COMP/24/0695,Mathematics,90,84,91,91,10,Low Risk
+COMP/24/0696,Biology,83,64,72,42,16,Moderate Risk
+COMP/24/0697,Chemistry,86,55,43,55,10,Moderate Risk
+COMP/24/0698,Information Technology,60,50,86,75,2,Moderate Risk
+COMP/24/0699,Physics,49,89,67,77,7,Moderate Risk
+COMP/24/0700,Computer Science,73,57,54,51,9,Moderate Risk
+COMP/24/0701,Information Technology,67,70,69,80,13,Low Risk
+COMP/24/0702,Chemistry,95,78,49,91,8,Moderate Risk
+COMP/24/0703,Physics,81,64,74,97,15,Low Risk
+COMP/24/0704,Chemistry,50,86,89,48,20,Low Risk
+COMP/24/0705,Statistics,75,53,67,93,6,Low Risk
+COMP/24/0706,Computer Science,64,82,30,84,14,Moderate Risk
+COMP/24/0707,Chemistry,54,61,82,73,16,Low Risk
+COMP/24/0708,Statistics,42,62,94,89,17,Low Risk
+COMP/24/0709,Physics,43,41,44,46,7,High Risk
+COMP/24/0710,Statistics,96,83,80,72,12,Low Risk
+COMP/24/0711,Computer Science,56,69,75,75,1,Moderate Risk
+COMP/24/0712,Statistics,55,75,55,43,8,Moderate Risk
+COMP/24/0713,Statistics,54,54,77,98,16,Low Risk
+COMP/24/0714,Statistics,54,95,100,48,16,Low Risk
+COMP/24/0715,Computer Science,98,84,75,99,9,Low Risk
+COMP/24/0716,Physics,93,63,80,47,10,Moderate Risk
+COMP/24/0717,Information Technology,42,100,66,31,19,Low Risk
+COMP/24/0718,Computer Science,58,57,93,68,6,Moderate Risk
+COMP/24/0719,Biology,72,88,42,72,18,Low Risk
+COMP/24/0720,Statistics,57,54,92,52,3,Moderate Risk
+COMP/24/0721,Biology,63,35,43,99,8,Moderate Risk
+COMP/24/0722,Mathematics,77,91,49,97,1,Moderate Risk
+COMP/24/0723,Mathematics,59,51,98,37,20,Moderate Risk
+COMP/24/0724,Chemistry,74,78,70,53,5,Moderate Risk
+COMP/24/0725,Information Technology,40,37,70,41,1,High Risk
+COMP/24/0726,Computer Science,48,45,64,61,20,Low Risk
+COMP/24/0727,Mathematics,44,65,94,73,19,Low Risk
+COMP/24/0728,Statistics,55,50,61,51,12,Low Risk
+COMP/24/0729,Statistics,97,45,40,56,2,High Risk
+COMP/24/0730,Chemistry,89,85,37,94,16,Low Risk
+COMP/24/0731,Statistics,42,92,38,57,11,Moderate Risk
+COMP/24/0732,Computer Science,76,93,95,69,18,Low Risk
+COMP/24/0733,Chemistry,92,43,76,73,2,Moderate Risk
+COMP/24/0734,Information Technology,94,51,53,48,15,Low Risk
+COMP/24/0735,Biology,96,91,33,42,2,Moderate Risk
+COMP/24/0736,Chemistry,55,59,69,71,17,Low Risk
+COMP/24/0737,Mathematics,49,45,65,35,7,High Risk
+COMP/24/0738,Statistics,79,96,83,50,7,Moderate Risk
+COMP/24/0739,Chemistry,78,72,84,100,13,Low Risk
+COMP/24/0740,Mathematics,58,77,39,46,1,High Risk
+COMP/24/0741,Biology,84,52,72,91,11,Low Risk
+COMP/24/0742,Mathematics,65,68,31,35,6,High Risk
+COMP/24/0743,Mathematics,59,92,30,54,11,Moderate Risk
+COMP/24/0744,Statistics,97,65,98,75,8,Low Risk
+COMP/24/0745,Chemistry,66,46,96,31,1,High Risk
+COMP/24/0746,Statistics,85,47,92,44,17,Moderate Risk
+COMP/24/0747,Information Technology,69,61,82,34,16,Low Risk
+COMP/24/0748,Information Technology,81,82,69,75,11,Low Risk
+COMP/24/0749,Biology,86,44,78,72,6,Low Risk
+COMP/24/0750,Statistics,56,55,33,33,1,High Risk
+COMP/24/0751,Physics,98,58,86,34,5,High Risk
+COMP/24/0752,Mathematics,99,93,74,68,13,Low Risk
+COMP/24/0753,Biology,52,76,52,73,13,Moderate Risk
+COMP/24/0754,Statistics,54,40,62,33,4,High Risk
+COMP/24/0755,Information Technology,68,71,35,76,8,High Risk
+COMP/24/0756,Computer Science,68,59,97,43,8,Moderate Risk
+COMP/24/0757,Statistics,62,82,64,36,4,Moderate Risk
+COMP/24/0758,Chemistry,49,53,60,93,9,Low Risk
+COMP/24/0759,Mathematics,71,59,55,32,6,High Risk
+COMP/24/0760,Mathematics,84,41,86,87,13,Low Risk
+COMP/24/0761,Statistics,84,62,71,64,5,Low Risk
+COMP/24/0762,Computer Science,56,68,85,77,2,Moderate Risk
+COMP/24/0763,Statistics,69,50,49,55,17,Moderate Risk
+COMP/24/0764,Chemistry,96,54,87,65,18,Low Risk
+COMP/24/0765,Physics,55,76,30,63,16,Moderate Risk
+COMP/24/0766,Physics,97,56,98,46,15,Low Risk
+COMP/24/0767,Information Technology,86,43,79,42,1,Moderate Risk
+COMP/24/0768,Chemistry,73,54,39,65,2,Moderate Risk
+COMP/24/0769,Statistics,55,90,79,48,12,Moderate Risk
+COMP/24/0770,Chemistry,77,49,93,38,15,Low Risk
+COMP/24/0771,Mathematics,84,80,39,97,19,Low Risk
+COMP/24/0772,Information Technology,73,40,64,60,2,High Risk
+COMP/24/0773,Physics,99,93,95,63,8,Low Risk
+COMP/24/0774,Biology,87,48,74,86,10,Low Risk
+COMP/24/0775,Biology,54,88,56,43,20,Moderate Risk
+COMP/24/0776,Mathematics,65,56,69,81,13,Low Risk
+COMP/24/0777,Information Technology,66,41,68,92,9,Moderate Risk
+COMP/24/0778,Biology,79,99,62,96,8,Low Risk
+COMP/24/0779,Information Technology,80,46,65,37,11,High Risk
+COMP/24/0780,Biology,88,50,67,100,19,Low Risk
+COMP/24/0781,Statistics,43,94,79,37,2,High Risk
+COMP/24/0782,Biology,47,93,75,39,16,Low Risk
+COMP/24/0783,Mathematics,74,99,84,51,18,Low Risk
+COMP/24/0784,Statistics,94,58,65,77,4,Moderate Risk
+COMP/24/0785,Computer Science,56,87,90,71,11,Low Risk
+COMP/24/0786,Physics,99,88,100,82,7,Low Risk
+COMP/24/0787,Information Technology,80,85,55,73,9,Low Risk
+COMP/24/0788,Chemistry,46,45,45,94,11,Moderate Risk
+COMP/24/0789,Physics,80,61,91,74,1,High Risk
+COMP/24/0790,Physics,56,75,84,95,16,Low Risk
+COMP/24/0791,Physics,85,56,80,98,15,Low Risk
+COMP/24/0792,Mathematics,93,87,43,92,10,Low Risk
+COMP/24/0793,Biology,49,91,55,73,7,Moderate Risk
+COMP/24/0794,Physics,46,74,60,58,8,Moderate Risk
+COMP/24/0795,Chemistry,78,84,47,59,20,Moderate Risk
+COMP/24/0796,Mathematics,68,92,36,73,8,Moderate Risk
+COMP/24/0797,Information Technology,78,66,46,55,13,Low Risk
+COMP/24/0798,Biology,42,61,35,40,13,High Risk
+COMP/24/0799,Computer Science,44,64,70,62,19,Low Risk
+COMP/24/0800,Physics,56,91,81,81,19,Low Risk
+COMP/24/0801,Information Technology,89,42,91,91,2,Moderate Risk
+COMP/24/0802,Biology,49,79,62,91,10,Low Risk
+COMP/24/0803,Statistics,70,55,50,88,6,Moderate Risk
+COMP/24/0804,Biology,72,51,76,55,20,Moderate Risk
+COMP/24/0805,Computer Science,71,61,68,74,20,Low Risk
+COMP/24/0806,Biology,61,65,35,100,14,Low Risk
+COMP/24/0807,Computer Science,68,72,36,64,3,Moderate Risk
+COMP/24/0808,Information Technology,88,91,89,57,11,Low Risk
+COMP/24/0809,Physics,47,62,67,51,9,Moderate Risk
+COMP/24/0810,Statistics,74,85,79,72,20,Low Risk
+COMP/24/0811,Chemistry,99,87,47,91,4,Moderate Risk
+COMP/24/0812,Computer Science,84,66,34,64,14,Moderate Risk
+COMP/24/0813,Information Technology,42,64,84,85,5,Moderate Risk
+COMP/24/0814,Biology,87,70,31,62,15,Moderate Risk
+COMP/24/0815,Statistics,53,70,39,58,9,Moderate Risk
+COMP/24/0816,Statistics,59,49,71,85,15,Low Risk
+COMP/24/0817,Biology,96,89,96,92,1,Low Risk
+COMP/24/0818,Biology,76,86,86,68,18,Low Risk
+COMP/24/0819,Physics,43,77,40,71,9,High Risk
+COMP/24/0820,Mathematics,83,83,40,98,10,Moderate Risk
+COMP/24/0821,Information Technology,92,87,91,89,19,Low Risk
+COMP/24/0822,Information Technology,67,41,93,87,19,Low Risk
+COMP/24/0823,Mathematics,79,96,52,64,6,Moderate Risk
+COMP/24/0824,Biology,87,39,35,88,2,High Risk
+COMP/24/0825,Physics,45,69,50,98,6,Moderate Risk
+COMP/24/0826,Statistics,50,84,66,64,16,Low Risk
+COMP/24/0827,Mathematics,97,62,38,80,2,Moderate Risk
+COMP/24/0828,Physics,85,41,51,30,18,Moderate Risk
+COMP/24/0829,Physics,56,55,75,94,13,Moderate Risk
+COMP/24/0830,Computer Science,80,59,61,75,1,Moderate Risk
+COMP/24/0831,Mathematics,40,46,47,57,15,Moderate Risk
+COMP/24/0832,Computer Science,82,83,38,44,20,Low Risk
+COMP/24/0833,Information Technology,44,94,61,66,16,Moderate Risk
+COMP/24/0834,Biology,86,72,84,42,15,Low Risk
+COMP/24/0835,Physics,62,40,97,54,5,Moderate Risk
+COMP/24/0836,Statistics,84,36,35,58,7,High Risk
+COMP/24/0837,Chemistry,96,80,78,53,10,Low Risk
+COMP/24/0838,Mathematics,95,57,63,48,7,Low Risk
+COMP/24/0839,Statistics,64,46,76,33,1,High Risk
+COMP/24/0840,Physics,45,54,95,89,17,Low Risk
+COMP/24/0841,Computer Science,52,61,92,55,18,Moderate Risk
+COMP/24/0842,Chemistry,77,77,64,56,3,High Risk
+COMP/24/0843,Statistics,61,44,83,94,20,Low Risk
+COMP/24/0844,Statistics,75,48,55,30,10,High Risk
+COMP/24/0845,Chemistry,51,99,48,51,1,High Risk
+COMP/24/0846,Physics,41,48,43,60,3,High Risk
+COMP/24/0847,Chemistry,63,65,36,78,9,High Risk
+COMP/24/0848,Information Technology,55,55,50,40,4,High Risk
+COMP/24/0849,Computer Science,93,58,42,50,4,Moderate Risk
+COMP/24/0850,Mathematics,80,90,91,85,12,Low Risk
+COMP/24/0851,Information Technology,82,76,72,62,5,Moderate Risk
+COMP/24/0852,Biology,47,84,96,93,13,Low Risk
+COMP/24/0853,Information Technology,70,65,45,98,15,Low Risk
+COMP/24/0854,Physics,40,40,54,65,7,Moderate Risk
+COMP/24/0855,Statistics,94,39,73,90,16,Low Risk
+COMP/24/0856,Computer Science,44,61,69,65,18,Moderate Risk
+COMP/24/0857,Mathematics,83,70,80,49,12,Low Risk
+COMP/24/0858,Information Technology,62,93,94,60,9,Moderate Risk
+COMP/24/0859,Computer Science,62,90,53,87,9,Low Risk
+COMP/24/0860,Information Technology,70,52,74,87,9,Low Risk
+COMP/24/0861,Information Technology,67,54,82,65,14,Low Risk
+COMP/24/0862,Chemistry,75,74,59,73,15,Low Risk
+COMP/24/0863,Mathematics,52,88,81,39,6,High Risk
+COMP/24/0864,Physics,56,65,67,70,5,Moderate Risk
+COMP/24/0865,Physics,63,72,34,39,2,High Risk
+COMP/24/0866,Chemistry,73,88,82,95,3,Low Risk
+COMP/24/0867,Computer Science,70,56,76,88,11,Low Risk
+COMP/24/0868,Mathematics,86,94,98,66,20,Low Risk
+COMP/24/0869,Information Technology,71,93,83,91,14,Low Risk
+COMP/24/0870,Information Technology,49,36,98,30,12,Moderate Risk
+COMP/24/0871,Computer Science,56,43,100,75,15,Low Risk
+COMP/24/0872,Computer Science,45,47,30,71,11,High Risk
+COMP/24/0873,Biology,49,61,97,49,10,Low Risk
+COMP/24/0874,Statistics,72,82,69,79,14,Low Risk
+COMP/24/0875,Physics,63,85,87,96,6,Low Risk
+COMP/24/0876,Statistics,75,72,40,36,7,High Risk
+COMP/24/0877,Mathematics,90,61,66,36,13,Moderate Risk
+COMP/24/0878,Computer Science,43,89,100,90,19,Low Risk
+COMP/24/0879,Chemistry,62,42,47,64,8,High Risk
+COMP/24/0880,Physics,60,72,62,77,2,High Risk
+COMP/24/0881,Information Technology,72,96,40,97,2,Low Risk
+COMP/24/0882,Physics,53,61,87,57,8,Moderate Risk
+COMP/24/0883,Information Technology,89,45,64,50,12,Moderate Risk
+COMP/24/0884,Physics,73,78,55,63,6,Low Risk
+COMP/24/0885,Chemistry,68,72,40,74,12,Low Risk
+COMP/24/0886,Mathematics,60,87,68,80,1,Low Risk
+COMP/24/0887,Computer Science,59,61,87,83,11,Low Risk
+COMP/24/0888,Biology,45,97,54,73,2,Moderate Risk
+COMP/24/0889,Chemistry,92,88,74,76,1,Moderate Risk
+COMP/24/0890,Mathematics,61,64,84,67,1,Moderate Risk
+COMP/24/0891,Biology,64,75,45,53,14,Moderate Risk
+COMP/24/0892,Information Technology,88,58,62,62,18,Moderate Risk
+COMP/24/0893,Computer Science,67,48,53,94,19,Low Risk
+COMP/24/0894,Statistics,96,91,50,89,14,Low Risk
+COMP/24/0895,Computer Science,52,77,39,64,10,High Risk
+COMP/24/0896,Physics,41,88,45,78,12,Low Risk
+COMP/24/0897,Information Technology,46,62,86,78,18,Low Risk
+COMP/24/0898,Physics,94,79,41,53,2,High Risk
+COMP/24/0899,Physics,96,87,34,49,4,Moderate Risk
+COMP/24/0900,Chemistry,81,90,80,43,3,Moderate Risk
+COMP/24/0901,Mathematics,56,63,68,96,10,Low Risk
+COMP/24/0902,Mathematics,70,75,59,42,13,Moderate Risk
+COMP/24/0903,Information Technology,53,95,60,95,6,Moderate Risk
+COMP/24/0904,Biology,48,55,37,67,2,High Risk
+COMP/24/0905,Biology,75,35,71,52,6,Moderate Risk
+COMP/24/0906,Information Technology,50,71,42,41,20,Moderate Risk
+COMP/24/0907,Physics,40,96,96,51,6,High Risk
+COMP/24/0908,Mathematics,68,99,81,50,14,Low Risk
+COMP/24/0909,Biology,62,50,63,42,10,High Risk
+COMP/24/0910,Biology,69,78,75,31,9,High Risk
+COMP/24/0911,Physics,77,83,30,99,13,Low Risk
+COMP/24/0912,Chemistry,65,92,62,59,9,Low Risk
+COMP/24/0913,Information Technology,69,50,59,75,5,Low Risk
+COMP/24/0914,Mathematics,62,69,46,51,7,High Risk
+COMP/24/0915,Information Technology,55,78,86,40,11,Moderate Risk
+COMP/24/0916,Statistics,71,51,33,33,18,Moderate Risk
+COMP/24/0917,Statistics,41,56,92,75,2,Moderate Risk
+COMP/24/0918,Computer Science,93,38,99,97,7,Low Risk
+COMP/24/0919,Mathematics,93,46,99,58,13,Low Risk
+COMP/24/0920,Chemistry,94,86,33,95,12,Moderate Risk
+COMP/24/0921,Chemistry,61,42,85,30,8,High Risk
+COMP/24/0922,Mathematics,65,38,59,89,8,Moderate Risk
+COMP/24/0923,Computer Science,75,45,74,51,14,Moderate Risk
+COMP/24/0924,Computer Science,79,78,77,69,7,Low Risk
+COMP/24/0925,Mathematics,40,62,44,79,4,Moderate Risk
+COMP/24/0926,Computer Science,45,52,68,49,20,Moderate Risk
+COMP/24/0927,Information Technology,41,65,41,58,16,Low Risk
+COMP/24/0928,Physics,55,40,97,57,12,Low Risk
+COMP/24/0929,Computer Science,96,70,50,60,1,High Risk
+COMP/24/0930,Chemistry,97,89,78,32,17,Low Risk
+COMP/24/0931,Information Technology,89,77,37,80,6,Moderate Risk
+COMP/24/0932,Computer Science,62,75,41,69,5,High Risk
+COMP/24/0933,Chemistry,78,99,95,94,19,Low Risk
+COMP/24/0934,Physics,46,93,96,56,14,Moderate Risk
+COMP/24/0935,Chemistry,53,86,70,90,7,Low Risk
+COMP/24/0936,Mathematics,62,99,79,86,2,Moderate Risk
+COMP/24/0937,Biology,86,46,48,89,6,Moderate Risk
+COMP/24/0938,Information Technology,44,42,88,43,1,Moderate Risk
+COMP/24/0939,Biology,41,78,33,98,2,High Risk
+COMP/24/0940,Mathematics,55,100,90,81,2,Low Risk
+COMP/24/0941,Physics,81,68,34,59,12,High Risk
+COMP/24/0942,Statistics,46,59,68,100,13,Moderate Risk
+COMP/24/0943,Mathematics,98,80,96,85,15,Low Risk
+COMP/24/0944,Mathematics,93,62,81,87,10,Low Risk
+COMP/24/0945,Biology,77,92,89,47,14,Low Risk
+COMP/24/0946,Information Technology,80,91,53,42,13,Moderate Risk
+COMP/24/0947,Biology,76,36,36,88,7,Moderate Risk
+COMP/24/0948,Biology,52,44,32,39,16,High Risk
+COMP/24/0949,Information Technology,59,84,71,92,11,Low Risk
+COMP/24/0950,Physics,47,51,78,53,15,Moderate Risk
+COMP/24/0951,Information Technology,79,79,52,84,2,Low Risk
+COMP/24/0952,Information Technology,79,35,58,77,8,Low Risk
+COMP/24/0953,Chemistry,95,76,84,83,1,Low Risk
+COMP/24/0954,Chemistry,90,82,74,77,19,Low Risk
+COMP/24/0955,Statistics,80,61,33,51,13,Moderate Risk
+COMP/24/0956,Physics,65,48,95,84,14,Low Risk
+COMP/24/0957,Computer Science,78,59,55,53,5,Moderate Risk
+COMP/24/0958,Mathematics,74,96,92,51,18,Low Risk
+COMP/24/0959,Statistics,60,44,73,58,2,High Risk
+COMP/24/0960,Biology,79,65,77,44,15,Low Risk
+COMP/24/0961,Biology,57,60,34,60,19,Low Risk
+COMP/24/0962,Chemistry,81,43,60,37,5,Moderate Risk
+COMP/24/0963,Information Technology,91,37,50,85,7,Moderate Risk
+COMP/24/0964,Statistics,65,57,38,63,19,Low Risk
+COMP/24/0965,Biology,42,80,59,78,7,Moderate Risk
+COMP/24/0966,Information Technology,56,93,98,95,4,Low Risk
+COMP/24/0967,Physics,85,37,72,84,5,Moderate Risk
+COMP/24/0968,Computer Science,75,95,49,82,11,Moderate Risk
+COMP/24/0969,Biology,42,41,62,86,5,Moderate Risk
+COMP/24/0970,Mathematics,45,71,43,89,2,High Risk
+COMP/24/0971,Biology,98,88,76,56,2,Moderate Risk
+COMP/24/0972,Mathematics,85,45,32,42,7,High Risk
+COMP/24/0973,Computer Science,75,94,77,34,9,Moderate Risk
+COMP/24/0974,Physics,93,73,44,69,7,Low Risk
+COMP/24/0975,Mathematics,77,93,81,52,7,Low Risk
+COMP/24/0976,Information Technology,95,100,74,41,10,Low Risk
+COMP/24/0977,Statistics,74,82,86,55,6,Moderate Risk
+COMP/24/0978,Biology,78,68,34,87,17,Moderate Risk
+COMP/24/0979,Physics,49,100,77,33,19,Low Risk
+COMP/24/0980,Information Technology,66,91,56,82,20,Low Risk
+COMP/24/0981,Mathematics,81,84,64,93,12,Low Risk
+COMP/24/0982,Computer Science,64,80,89,37,20,Moderate Risk
+COMP/24/0983,Chemistry,46,84,100,61,3,Moderate Risk
+COMP/24/0984,Statistics,63,59,74,86,15,Low Risk
+COMP/24/0985,Physics,79,40,79,79,15,Low Risk
+COMP/24/0986,Biology,45,43,84,42,11,High Risk
+COMP/24/0987,Statistics,42,58,79,85,19,Low Risk
+COMP/24/0988,Information Technology,67,97,58,79,18,Low Risk
+COMP/24/0989,Chemistry,63,35,51,37,2,High Risk
+COMP/24/0990,Information Technology,56,87,40,71,18,Low Risk
+COMP/24/0991,Physics,68,52,59,68,7,Moderate Risk
+COMP/24/0992,Physics,47,68,98,97,18,Low Risk
+COMP/24/0993,Biology,47,96,78,37,6,Moderate Risk
+COMP/24/0994,Information Technology,42,74,97,81,8,Low Risk
+COMP/24/0995,Chemistry,73,73,74,35,13,Moderate Risk
+COMP/24/0996,Biology,67,47,55,85,7,Moderate Risk
+COMP/24/0997,Information Technology,49,94,92,44,17,Moderate Risk
+COMP/24/0998,Statistics,50,45,70,94,4,Moderate Risk
+COMP/24/0999,Statistics,69,63,53,65,4,High Risk
+COMP/24/1000,Statistics,72,55,92,36,7,High Risk

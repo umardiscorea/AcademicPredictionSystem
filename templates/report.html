@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Risk Assessment Report</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body{
+            background:#f8f9fa;
+        }
+
+        .report-card{
+            max-width:900px;
+            margin:auto;
+            margin-top:30px;
+            margin-bottom:30px;
+        }
+
+        @media print{
+
+            .no-print{
+                display:none;
+            }
+
+            body{
+                background:white;
+            }
+
+            .card{
+                border:none;
+                box-shadow:none;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card shadow report-card">
+
+<div class="card-header bg-primary text-white text-center">
+
+<h2>🎓 Academic Performance Prediction System</h2>
+
+<h5>Academic Risk Assessment Report</h5>
+
+</div>
+
+<div class="card-body">
+
+<div class="row">
+
+<div class="col-md-6">
+
+<p><strong>Student Name:</strong> {{ student.fullname }}</p>
+
+<p><strong>Matric Number:</strong> {{ student.matric_no }}</p>
+
+<p><strong>Department:</strong> {{ student.department }}</p>
+
+<p><strong>Level:</strong> {{ student.level }}</p>
+
+</div>
+
+<div class="col-md-6">
+
+<p><strong>Attendance:</strong> {{ student.attendance }}%</p>
+
+<p><strong>Assignment:</strong> {{ student.assignment }}</p>
+
+<p><strong>Test:</strong> {{ student.test }}</p>
+
+<p><strong>Exam:</strong> {{ student.exam }}</p>
+
+<p><strong>Study Hours:</strong> {{ student.study_hours }} hrs/week</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<h4>Prediction Result</h4>
+
+{% if student.predicted_class == "Low Risk" %}
+
+<div class="alert alert-success">
+
+<h4>🟢 LOW ACADEMIC RISK</h4>
+
+</div>
+
+{% elif student.predicted_class == "Moderate Risk" %}
+
+<div class="alert alert-warning">
+
+<h4>🟡 MODERATE ACADEMIC RISK</h4>
+
+</div>
+
+{% elif student.predicted_class == "High Risk" %}
+
+<div class="alert alert-danger">
+
+<h4>🔴 HIGH ACADEMIC RISK</h4>
+
+</div>
+
+{% else %}
+
+<div class="alert alert-secondary">
+
+Prediction has not been performed.
+
+</div>
+
+{% endif %}
+
+<h5>Confidence</h5>
+
+<div class="progress mb-4">
+
+<div
+class="progress-bar"
+role="progressbar"
+style="width: {{ student.confidence }}%;">
+
+{{ student.confidence }}%
+
+</div>
+
+</div>
+
+<h5>Recommendation</h5>
+
+<div class="alert alert-info">
+
+{{ student.recommendation }}
+
+</div>
+
+<hr>
+
+<div class="text-center">
+
+<a href="/student" class="btn btn-secondary no-print">
+
+<i class="bi bi-arrow-left"></i>
+
+Back
+
+</a>
+
+<button onclick="window.print()" class="btn btn-primary no-print">
+
+<i class="bi bi-printer"></i>
+
+Print Report
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
