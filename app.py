@@ -38,12 +38,30 @@ def login():
 def dashboard():
     total_students = Student.query.count()
 
+    predictions = Student.query.filter(
+        Student.predicted_class != "Not Predicted"
+    ).count()
+
+    low_risk = Student.query.filter(
+        Student.predicted_class == "Low Risk"
+    ).count()
+
+    moderate_risk = Student.query.filter(
+        Student.predicted_class == "Moderate Risk"
+    ).count()
+
+    high_risk = Student.query.filter(
+        Student.predicted_class == "High Risk"
+    ).count()
+
     return render_template(
         "dashboard.html",
-        total_students=total_students
+        total_students=total_students,
+        predictions=predictions,
+        low_risk=low_risk,
+        moderate_risk=moderate_risk,
+        high_risk=high_risk
     )
-
-
 # ==========================================
 # Student Registration
 # ==========================================

@@ -50,13 +50,48 @@
                 <div class="card-body text-center">
                     <i class="bi bi-graph-up-arrow display-3 text-success"></i>
 
-                    <h3>0</h3>
+                    <h3>{{ predictions }}</h3>
 
                     <h5>Predictions</h5>
                 </div>
             </div>
         </div>
+<!-- Low Risk -->
+<div class="col-md-4 mt-4">
+    <div class="card shadow border-0">
+        <div class="card-body text-center">
+            <i class="bi bi-emoji-smile-fill display-3 text-success"></i>
 
+            <h3>{{ low_risk }}</h3>
+
+            <h5>Low Risk</h5>
+        </div>
+    </div>
+</div>
+<!-- Moderate Risk -->
+<div class="col-md-4 mt-4">
+    <div class="card shadow border-0">
+        <div class="card-body text-center">
+            <i class="bi bi-exclamation-circle-fill display-3 text-warning"></i>
+
+            <h3>{{ moderate_risk }}</h3>
+
+            <h5>Moderate Risk</h5>
+        </div>
+    </div>
+</div>
+<!-- High Risk -->
+<div class="col-md-4 mt-4">
+    <div class="card shadow border-0">
+        <div class="card-body text-center">
+            <i class="bi bi-exclamation-triangle-fill display-3 text-danger"></i>
+
+            <h3>{{ high_risk }}</h3>
+
+            <h5>High Risk</h5>
+        </div>
+    </div>
+</div>
         <!-- Status -->
         <div class="col-md-4">
             <div class="card shadow border-0">
@@ -73,7 +108,71 @@
     </div>
 
     <hr class="my-4">
+<div class="row mt-4">
 
+    <!-- Bar Chart -->
+    <div class="col-lg-12">
+
+        <div class="card shadow border-0">
+
+            <div class="card-body">
+
+                <h5 class="text-center mb-3">
+                    📊 Academic Risk Distribution
+                </h5>
+
+                <div style="height:320px;">
+                    <canvas id="riskChart"></canvas>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+<script>
+const pieCtx = document.getElementById('pieChart');
+
+new Chart(pieCtx, {
+    type: 'pie',
+    data: {
+        labels: [
+            'Low Risk',
+            'Moderate Risk',
+            'High Risk'
+        ],
+        datasets: [{
+            data: [
+                {{ low_risk }},
+                {{ moderate_risk }},
+                {{ high_risk }}
+            ],
+            backgroundColor: [
+                '#198754',
+                '#ffc107',
+                '#dc3545'
+            ],
+            borderWidth: 1
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+            legend: {
+                position: 'bottom',
+                labels: {
+                    font: {
+                        size: 13
+                    },
+                    padding: 15
+                }
+            }
+        }
+    }
+});
+</script>
+   
     <div class="text-center">
 
         <a href="/student" class="btn btn-primary btn-lg">
@@ -89,6 +188,58 @@
     </div>
 
 </div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+const ctx = document.getElementById('riskChart');
+
+new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: ['Low Risk', 'Moderate Risk', 'High Risk'],
+        datasets: [{
+            label: 'Number of Students',
+            data: [
+                {{ low_risk }},
+                {{ moderate_risk }},
+                {{ high_risk }}
+            ],
+            backgroundColor: [
+                '#198754',
+                '#ffc107',
+                '#dc3545'
+            ]
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+            legend: {
+                display: false
+            }
+        },
+        scales: {
+            x: {
+                ticks: {
+                    font: {
+                        size: 14
+                    }
+                }
+            },
+            y: {
+                beginAtZero: true,
+                ticks: {
+                    stepSize: 1,
+                    font: {
+                        size: 14
+                    }
+                }
+            }
+        }
+    }
+});
+</script>
 
 </body>
 </html>
