@@ -34,6 +34,9 @@ def login():
 # ==========================================
 # Dashboard
 # ==========================================
+# ==========================================
+# Dashboard
+# ==========================================
 @app.route("/dashboard")
 def dashboard():
     total_students = Student.query.count()
@@ -54,13 +57,18 @@ def dashboard():
         Student.predicted_class == "High Risk"
     ).count()
 
+    recent_predictions = Student.query.filter(
+        Student.predicted_class != "Not Predicted"
+    ).order_by(Student.id.desc()).limit(5).all()
+
     return render_template(
         "dashboard.html",
         total_students=total_students,
         predictions=predictions,
         low_risk=low_risk,
         moderate_risk=moderate_risk,
-        high_risk=high_risk
+        high_risk=high_risk,
+        recent_predictions=recent_predictions
     )
 # ==========================================
 # Student Registration
@@ -170,6 +178,20 @@ def predict_student(id):
     db.session.commit()
 
     return redirect(url_for("student"))
+# ==========================================
+# Prediction Records
+# ==========================================
+@app.route("/prediction-records")
+def prediction_records():
+
+    students = Student.query.filter(
+        Student.predicted_class != "Not Predicted"
+    ).all()
+
+    return render_template(
+        "prediction_records.html",
+        students=students
+    )
 # ==========================================
 # Student Report
 # ==========================================

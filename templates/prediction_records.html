@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prediction Records</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css" rel="stylesheet">
+<style>
+
+@media print {
+
+    #noPrint,
+    #noPrintSearch {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    .card {
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+}
+
+</style>
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <div>
+
+            <h2 class="fw-bold">
+                <i class="bi bi-clipboard-data-fill text-primary"></i>
+                Prediction Records
+            </h2>
+
+            <p class="text-muted mb-0">
+                View all students with prediction results.
+            </p>
+
+        </div>
+
+        <div id="noPrint">
+
+   <button onclick="printPredictionList()"
+        class="btn btn-success me-2">
+
+    <i class="bi bi-printer-fill"></i>
+    Print List
+
+</button>
+
+    <a href="/dashboard"
+       class="btn btn-primary">
+
+        <i class="bi bi-arrow-left-circle"></i>
+        Back to Dashboard
+
+    </a>
+
+</div>
+
+    </div>
+
+    <div class="card shadow border-0">
+
+    <div class="card-header bg-primary text-white">
+
+        <h5 class="mb-0">
+            <i class="bi bi-table"></i>
+            Student Prediction Records
+        </h5>
+
+    </div>
+
+    <div class="card-body">
+<div class="row mb-3" id="noPrintSearch">
+
+    <!-- Search Box -->
+    <div class="col-md-6">
+
+        <input
+            type="text"
+            id="searchInput"
+            class="form-control"
+            placeholder="🔍 Search by Matric Number, Name or Department">
+
+    </div>
+
+    <!-- Risk Filter -->
+    <div class="col-md-3">
+
+        <select id="riskFilter" class="form-select">
+
+            <option value="">All Risk Levels</option>
+            <option value="Low Risk">Low Risk</option>
+            <option value="Moderate Risk">Moderate Risk</option>
+            <option value="High Risk">High Risk</option>
+
+        </select>
+
+    </div>
+
+</div>
+        <div class="table-responsive" id="printArea">
+
+           <table id="predictionTable"
+       class="table table-hover table-bordered align-middle">
+
+                <thead class="table-dark">
+
+                    <tr>
+
+                        <th>Matric No</th>
+                        <th>Student Name</th>
+                        <th>Department</th>
+                        <th>Risk Level</th>
+                        <th>Confidence</th>
+                        <th>Report</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                {% for student in students %}
+
+                <tr>
+
+                    <td>{{ student.matric_no }}</td>
+
+                    <td>{{ student.fullname }}</td>
+
+                    <td>{{ student.department }}</td>
+
+                    <td>
+
+                        {% if student.predicted_class == "Low Risk" %}
+
+                            <span class="badge bg-success">
+                                Low Risk
+                            </span>
+
+                        {% elif student.predicted_class == "Moderate Risk" %}
+
+                            <span class="badge bg-warning text-dark">
+                                Moderate Risk
+                            </span>
+
+                        {% elif student.predicted_class == "High Risk" %}
+
+                            <span class="badge bg-danger">
+                                High Risk
+                            </span>
+
+                        {% else %}
+
+                            <span class="badge bg-secondary">
+                                Not Predicted
+                            </span>
+
+                        {% endif %}
+
+                    </td>
+
+                    <td>{{ student.confidence }}%</td>
+
+                    <td>
+
+                        <a href="/report/{{ student.id }}"
+                           class="btn btn-primary btn-sm">
+
+                            <i class="bi bi-file-earmark-text"></i>
+                            Report
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+<script>
+
+const searchInput = document.getElementById("searchInput");
+const riskFilter = document.getElementById("riskFilter");
+const table = document.getElementById("predictionTable");
+
+function filterTable() {
+
+    let search = searchInput.value.toLowerCase();
+    let risk = riskFilter.value.toLowerCase();
+
+    let rows = table.getElementsByTagName("tr");
+
+    for (let i = 1; i < rows.length; i++) {
+
+        let text = rows[i].textContent.toLowerCase();
+
+        let matchesSearch = text.indexOf(search) > -1;
+        let matchesRisk = risk === "" || text.indexOf(risk) > -1;
+
+        if (matchesSearch && matchesRisk) {
+            rows[i].style.display = "";
+        } else {
+            rows[i].style.display = "none";
+        }
+
+    }
+
+}
+
+searchInput.addEventListener("keyup", filterTable);
+
+riskFilter.addEventListener("change", filterTable);
+// =========================================
+// Print Prediction Records
+// =========================================
+
+function printPredictionList() {
+
+    let rows = document.querySelectorAll("#predictionTable tbody tr");
+
+    let printContent = `
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Prediction Records</title>
+
+        <style>
+
+            body{
+                font-family: Arial, sans-serif;
+                margin:40px;
+            }
+
+            h2{
+                text-align:center;
+                margin-bottom:5px;
+            }
+
+            h4{
+                text-align:center;
+                margin-top:0;
+                margin-bottom:25px;
+            }
+
+            table{
+                width:100%;
+                border-collapse:collapse;
+            }
+
+            th, td{
+                border:1px solid black;
+                padding:8px;
+                text-align:left;
+            }
+
+            th{
+                background:#dddddd;
+            }
+
+        </style>
+
+    </head>
+
+    <body>
+
+        <h2>ACADEMIC PERFORMANCE PREDICTION SYSTEM</h2>
+
+        <h4>Prediction Records</h4>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Matric No</th>
+                    <th>Student Name</th>
+                    <th>Department</th>
+                    <th>Risk Level</th>
+                    <th>Confidence</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+    `;
+
+    rows.forEach(function(row){
+
+        if(row.style.display !== "none"){
+
+            let cells = row.getElementsByTagName("td");
+
+            printContent += `
+                <tr>
+                    <td>${cells[0].innerText}</td>
+                    <td>${cells[1].innerText}</td>
+                    <td>${cells[2].innerText}</td>
+                    <td>${cells[3].innerText}</td>
+                    <td>${cells[4].innerText}</td>
+                </tr>
+            `;
+
+        }
+
+    });
+
+    printContent += `
+            </tbody>
+
+        </table>
+
+        <br>
+
+        <p><strong>Date Printed:</strong> ${new Date().toLocaleString()}</p>
+
+    </body>
+
+    </html>
+    `;
+
+    let printWindow = window.open("", "_blank");
+
+    printWindow.document.write(printContent);
+
+    printWindow.document.close();
+
+    printWindow.focus();
+
+    printWindow.print();
+
+}
+</script>
+</body>
+
+</html>
