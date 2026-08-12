@@ -1,179 +1,242 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Academic Risk Assessment Report</title>
+
+    <title>Student Prediction Report</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css" rel="stylesheet">
 
     <style>
-        body{
-            background:#f8f9fa;
-        }
-
-        .report-card{
-            max-width:900px;
-            margin:auto;
-            margin-top:30px;
-            margin-bottom:30px;
-        }
-
-        @media print{
-
-            .no-print{
-                display:none;
+        @media print {
+            .no-print {
+                display: none;
             }
 
-            body{
-                background:white;
+            body {
+                background: white;
             }
 
-            .card{
-                border:none;
-                box-shadow:none;
+            .card {
+                border: none !important;
+                box-shadow: none !important;
             }
         }
     </style>
-
 </head>
 
-<body>
+<body class="bg-light">
 
-<div class="container">
+<div class="container py-4">
 
-<div class="card shadow report-card">
+    <!-- Action Buttons -->
+    <div class="d-flex justify-content-end gap-2 mb-3 no-print">
 
-<div class="card-header bg-primary text-white text-center">
+        <button onclick="window.print()"
+                class="btn btn-success rounded-pill px-4">
 
-<h2>🎓 Academic Performance Prediction System</h2>
+            <i class="bi bi-printer-fill"></i>
+            Print Report
 
-<h5>Academic Risk Assessment Report</h5>
+        </button>
 
-</div>
+        <a href="/prediction-records"
+           class="btn btn-primary rounded-pill px-4">
 
-<div class="card-body">
+            <i class="bi bi-arrow-left-circle-fill"></i>
+            Back
 
-<div class="row">
+        </a>
 
-<div class="col-md-6">
+    </div>
 
-<p><strong>Student Name:</strong> {{ student.fullname }}</p>
+    <!-- Report Card -->
+    <div class="card shadow-lg border-0">
 
-<p><strong>Matric Number:</strong> {{ student.matric_no }}</p>
+        <div class="card-body p-5">
 
-<p><strong>Department:</strong> {{ student.department }}</p>
+            <!-- Header -->
+            <div class="text-center mb-4">
 
-<p><strong>Level:</strong> {{ student.level }}</p>
+                <h2 class="fw-bold text-primary mb-1">
+                    SA'ADU ZUNGUR UNIVERSITY, BAUCHI
+                </h2>
 
-</div>
+                <h4 class="fw-semibold text-dark mb-2">
+                    Academic Performance Prediction System
+                </h4>
 
-<div class="col-md-6">
+                <h5 class="text-secondary">
+                    Student Prediction Report
+                </h5>
 
-<p><strong>Attendance:</strong> {{ student.attendance }}%</p>
+            </div>
 
-<p><strong>Assignment:</strong> {{ student.assignment }}</p>
+            <hr class="mb-4">
 
-<p><strong>Test:</strong> {{ student.test }}</p>
+            <!-- Student Information -->
+            <h5 class="fw-bold text-primary mb-3">
+                <i class="bi bi-person-vcard-fill"></i>
+                Student Information
+            </h5>
 
-<p><strong>Exam:</strong> {{ student.exam }}</p>
+            <div class="row mb-4">
 
-<p><strong>Study Hours:</strong> {{ student.study_hours }} hrs/week</p>
+                <div class="col-md-6">
 
-</div>
+                    <table class="table table-borderless">
 
-</div>
+                        <tr>
+                            <th width="40%">Matric Number</th>
+                            <td>{{ student.matric_no }}</td>
+                        </tr>
 
-<hr>
+                        <tr>
+                            <th>Full Name</th>
+                            <td>{{ student.fullname }}</td>
+                        </tr>
 
-<h4>Prediction Result</h4>
+                        <tr>
+                            <th>Department</th>
+                            <td>{{ student.department }}</td>
+                        </tr>
 
-{% if student.predicted_class == "Low Risk" %}
+                        <tr>
+                            <th>Level</th>
+                            <td>{{ student.level }}</td>
+                        </tr>
 
-<div class="alert alert-success">
+                    </table>
 
-<h4>🟢 LOW ACADEMIC RISK</h4>
+                </div>
 
-</div>
+                <div class="col-md-6">
 
-{% elif student.predicted_class == "Moderate Risk" %}
+                    <table class="table table-borderless">
 
-<div class="alert alert-warning">
+                        <tr>
+                            <th width="45%">Semester GPA</th>
+                            <td>{{ student.gpa }}</td>
+                        </tr>
 
-<h4>🟡 MODERATE ACADEMIC RISK</h4>
+                        <tr>
+                            <th>Cumulative CGPA</th>
+                            <td>{{ student.cgpa }}</td>
+                        </tr>
 
-</div>
+                        <tr>
+                            <th>Attendance</th>
+                            <td>{{ student.attendance }}%</td>
+                        </tr>
 
-{% elif student.predicted_class == "High Risk" %}
+                        <tr>
+                            <th>Study Hours</th>
+                            <td>{{ student.study_hours }} hrs/week</td>
+                        </tr>
 
-<div class="alert alert-danger">
+                    </table>
 
-<h4>🔴 HIGH ACADEMIC RISK</h4>
+                </div>
 
-</div>
+            </div>
 
-{% else %}
+            <hr class="mb-4">
 
-<div class="alert alert-secondary">
+            <!-- Prediction Result -->
+            <h5 class="fw-bold text-primary mb-3">
+                <i class="bi bi-graph-up-arrow"></i>
+                Prediction Result
+            </h5>
 
-Prediction has not been performed.
+            <div class="row align-items-center mb-4">
 
-</div>
+                <div class="col-md-6">
 
-{% endif %}
+                    <p class="mb-2">
+                        <strong>Risk Level:</strong>
+                    </p>
 
-<h5>Confidence</h5>
+                    {% if student.predicted_class == "Low Risk" %}
 
-<div class="progress mb-4">
+                        <span class="badge bg-success fs-6 px-4 py-2">
+                            🟢 Low Academic Risk
+                        </span>
 
-<div
-class="progress-bar"
-role="progressbar"
-style="width: {{ student.confidence }}%;">
+                    {% elif student.predicted_class == "Moderate Risk" %}
 
-{{ student.confidence }}%
+                        <span class="badge bg-warning text-dark fs-6 px-4 py-2">
+                            🟡 Moderate Academic Risk
+                        </span>
 
-</div>
+                    {% elif student.predicted_class == "High Risk" %}
 
-</div>
+                        <span class="badge bg-danger fs-6 px-4 py-2">
+                            🔴 High Academic Risk
+                        </span>
 
-<h5>Recommendation</h5>
+                    {% else %}
 
-<div class="alert alert-info">
+                        <span class="badge bg-secondary fs-6 px-4 py-2">
+                            Not Predicted
+                        </span>
 
-{{ student.recommendation }}
+                    {% endif %}
 
-</div>
+                </div>
 
-<hr>
+                <div class="col-md-6 text-md-end mt-3 mt-md-0">
 
-<div class="text-center">
+                    <p class="mb-1">
+                        <strong>Prediction Confidence</strong>
+                    </p>
 
-<a href="/student" class="btn btn-secondary no-print">
+                    <h2 class="text-primary fw-bold mb-0">
+                        {{ student.confidence }}%
+                    </h2>
 
-<i class="bi bi-arrow-left"></i>
+                </div>
 
-Back
+            </div>
 
-</a>
+            <hr class="mb-4">
 
-<button onclick="window.print()" class="btn btn-primary no-print">
+            <!-- Recommendation -->
+            <h5 class="fw-bold text-primary mb-3">
+                <i class="bi bi-lightbulb-fill"></i>
+                Academic Recommendation
+            </h5>
 
-<i class="bi bi-printer"></i>
+            <div class="alert alert-info border-0 p-4 mb-4">
 
-Print Report
+                <p class="mb-0 fs-6">
+                    {{ student.recommendation }}
+                </p>
 
-</button>
+            </div>
 
-</div>
+            <!-- Footer -->
+            <div class="text-center text-muted mt-5">
 
-</div>
+                <hr>
 
-</div>
+                <p class="mb-1">
+                    Generated by Academic Performance Prediction System
+                </p>
+
+                <small> 
+                    Date: Generated from the system 
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
 
 </div>
 
 </body>
-
 </html>

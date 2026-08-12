@@ -84,9 +84,8 @@ def student():
             department=request.form["department"],
             level=request.form["level"],
             attendance=float(request.form["attendance"]),
-            assignment=float(request.form["assignment"]),
-            test=float(request.form["test"]),
-            exam=float(request.form["exam"]),
+           gpa=float(request.form["gpa"]),
+           cgpa=float(request.form["cgpa"]),
             study_hours=float(request.form["study_hours"]),
             predicted_class="Not Predicted"
         )
@@ -129,13 +128,12 @@ def predict_student(id):
 
     # Prepare Features
     features = np.array([[
-        department,
-        student.attendance,
-        student.assignment,
-        student.test,
-        student.exam,
-        student.study_hours
-    ]])
+    department,
+    student.attendance,
+    student.gpa,
+    student.cgpa,
+    student.study_hours
+]])
 
     # Predict Risk Level
     prediction = model.predict(features)

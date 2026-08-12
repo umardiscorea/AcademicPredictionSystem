@@ -62,17 +62,7 @@
                                required>
                     </div>
 
-                  <div class="col-md-6 mb-3">
-    <label class="form-label">Exam Score</label>
-
-    <input
-        type="number"
-        class="form-control"
-        name="exam"
-        min="0"
-        max="100"
-        required>
-</div>  
+                  
                     <div class="col-md-6 mb-3">
                         <label class="form-label">Level</label>
 
@@ -102,24 +92,28 @@
                     </div>
 
                     <div class="col-md-4 mb-3">
-                        <label class="form-label">Assignment Score</label>
-                        <input type="number"
-                               class="form-control"
-                               name="assignment"
-                               min="0"
-                               max="100"
-                               required>
-                    </div>
+    <label class="form-label">Semester GPA</label>
+    <input type="number"
+           class="form-control"
+           name="gpa"
+           min="0.00"
+           max="5.00"
+           step="0.01"
+           placeholder="e.g. 3.75"
+           required>
+</div>
 
-                    <div class="col-md-4 mb-3">
-                        <label class="form-label">Test Score</label>
-                        <input type="number"
-                               class="form-control"
-                               name="test"
-                               min="0"
-                               max="100"
-                               required>
-                    </div>
+<div class="col-md-4 mb-3">
+    <label class="form-label">Cumulative CGPA</label>
+    <input type="number"
+           class="form-control"
+           name="cgpa"
+           min="0.00"
+           max="5.00"
+           step="0.01"
+           placeholder="e.g. 3.40"
+           required>
+</div>
 
                     <div class="col-md-6 mb-3">
     <label class="form-label">Department</label>
@@ -190,9 +184,8 @@
                     <th>Department</th>
                     <th>Level</th>
                     <th>Attendance</th>
-                    <th>Assignment</th>
-                    <th>Test</th>
-                    <th>Exam</th>
+                   <th>GPA</th> 
+                   <th>CGPA</th>
                     <th>Study Hours</th>
                     <th>Academic Risk</th>
                     <th>Actions</th>
@@ -213,9 +206,8 @@
                     <td>{{ student.department }}</td>
                     <td>{{ student.level }}</td>
                     <td>{{ student.attendance }}</td>
-                    <td>{{ student.assignment }}</td>
-                    <td>{{ student.test }}</td>
-                    <td>{{ student.exam }}</td>
+                   <td>{{ student.gpa }}</td> 
+                   <td>{{ student.cgpa }}</td>
                     <td>{{ student.study_hours }}</td>
 
                     <td>

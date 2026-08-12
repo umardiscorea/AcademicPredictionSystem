@@ -130,9 +130,11 @@
                         <th>Matric No</th>
                         <th>Student Name</th>
                         <th>Department</th>
-                        <th>Risk Level</th>
-                        <th>Confidence</th>
-                        <th>Report</th>
+<th>GPA</th>
+<th>CGPA</th>
+<th>Risk Level</th>
+<th>Confidence</th>
+<th>Report</th>
 
                     </tr>
 
@@ -148,12 +150,13 @@
 
                     <td>{{ student.fullname }}</td>
 
-                    <td>{{ student.department }}</td>
+  <td>{{ student.department }}</td>
+<td>{{ student.gpa }}</td>
+<td>{{ student.cgpa }}</td>
 
-                    <td>
+<td>
 
-                        {% if student.predicted_class == "Low Risk" %}
-
+    {% if student.predicted_class == "Low Risk" %}
                             <span class="badge bg-success">
                                 Low Risk
                             </span>
@@ -307,6 +310,8 @@ function printPredictionList() {
                     <th>Matric No</th>
                     <th>Student Name</th>
                     <th>Department</th>
+                    <th>GPA</th>
+                    <th>CGPA</th>
                     <th>Risk Level</th>
                     <th>Confidence</th>
                 </tr>

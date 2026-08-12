@@ -2,7 +2,6 @@ from flask_sqlalchemy import SQLAlchemy
 
 db = SQLAlchemy()
 
-
 class Student(db.Model):
     __tablename__ = "students"
 
@@ -13,10 +12,10 @@ class Student(db.Model):
     department = db.Column(db.String(100), nullable=False)
     level = db.Column(db.String(10), nullable=False)
 
+    gpa = db.Column(db.Float, nullable=False)
+    cgpa = db.Column(db.Float, nullable=False)
+
     attendance = db.Column(db.Float, nullable=False)
-    assignment = db.Column(db.Float, nullable=False)
-    test = db.Column(db.Float, nullable=False)
-    exam = db.Column(db.Float, nullable=False)
     study_hours = db.Column(db.Float, nullable=False)
 
     predicted_class = db.Column(db.String(50), default="Not Predicted")
